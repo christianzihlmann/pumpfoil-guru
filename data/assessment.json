@@ -1,24 +1,24 @@
 {
-  "slot_done": "2026-11-28T16:53:08+00:00",
+  "slot_done": "2026-11-29T05:08:35+00:00",
   "days": {
     "2026-11-29": {
-      "headline": "Foggy morning, flat Sunday ahead",
-      "subline": "Fog until 10:00, then dead flat all day. Frosty start at -3 °C.",
+      "headline": "Ready for a session in the fog?",
+      "subline": "Fog until 12:00, then dead flat. Frosty -2 °C start, lake 9 °C.",
       "source": "model",
-      "written": "2026-11-28T11:08:54+00:00",
-      "slot": "2026-11-28-midday",
-      "sig": "[\"mixed\", [\"FOG\", \"m\", \"m\"], [\"BEST\", \"m\", \"a\"], [\"FLAT\", \"m\", \"a\"], [\"COLD\", \"\", \"\"]]",
+      "written": "2026-11-29T05:08:35+00:00",
+      "slot": "2026-11-29-morning",
+      "sig": "[\"mixed\", [\"FOG\", \"m\", \"d\"], [\"BEST\", \"d\", \"a\"], [\"FLAT\", \"m\", \"a\"], [\"COLD\", \"\", \"\"]]",
       "points": [
         {
           "theme": "FOG",
-          "text": "Fog until 10:00, visibility down to 1.2 km.",
+          "text": "Fog until 12:00, visibility down to 0.1 km.",
           "from": "07:53",
-          "to": "10:00"
+          "to": "12:00"
         },
         {
           "theme": "BEST",
-          "text": "Best window from 10:00.",
-          "from": "10:00",
+          "text": "Best window from 12:00.",
+          "from": "12:00",
           "to": "16:46"
         },
         {
@@ -29,13 +29,13 @@
         },
         {
           "theme": "COLD",
-          "text": "Frosty start: -3 °C.",
+          "text": "Frosty start: -2 °C.",
           "from": null,
           "to": null
         },
         {
           "theme": "TEMP",
-          "text": "Air -3–4 °C. Lake 10 °C.",
+          "text": "Air -2–4 °C. Lake 9 °C.",
           "from": null,
           "to": null
         }
@@ -43,8 +43,8 @@
       "facts": {
         "window": "07:53–16:46",
         "mood": "mixed",
-        "tmin": -3.4,
-        "tmax": 3.6,
+        "tmin": -1.7,
+        "tmax": 3.9,
         "wind": [
           0,
           2
@@ -52,8 +52,8 @@
         "gust_max": 4,
         "uv_max": 1.4,
         "aqi_max": 40,
-        "lake": 9.6,
-        "ok_share": 0.7,
+        "lake": 9.3,
+        "ok_share": 0.5,
         "sun_share": 0.0
       },
       "model": "claude-opus-5-5"
@@ -104,16 +104,16 @@
       "model": "claude-opus-5-5"
     },
     "2026-12-01": {
-      "headline": "Ready for a session in the fog?",
-      "subline": "Best window from 11:00.",
-      "source": "placeholder",
-      "written": "2026-11-28T23:08:37+00:00",
-      "slot": null,
-      "sig": null,
+      "headline": "Misty Tuesday, glassy water underneath",
+      "subline": "Fog lifts at 11:00, then dead flat. Air 1–5 °C, lake 9 °C.",
+      "source": "model",
+      "written": "2026-11-29T05:08:35+00:00",
+      "slot": "2026-11-29-morning",
+      "sig": "[\"mixed\", [\"FOG\", \"m\", \"d\"], [\"BEST\", \"d\", \"a\"], [\"FLAT\", \"m\", \"a\"], [\"COLD\", \"\", \"\"]]",
       "points": [
         {
           "theme": "FOG",
-          "text": "Fog until 09:00 and 10:00–11:00, visibility down to 0.1 km.",
+          "text": "Fog until 11:00, visibility down to 0.1 km.",
           "from": "07:55",
           "to": "11:00"
         },
@@ -131,13 +131,13 @@
         },
         {
           "theme": "COLD",
-          "text": "Frosty start: 2 °C.",
+          "text": "Frosty start: 1 °C.",
           "from": null,
           "to": null
         },
         {
           "theme": "TEMP",
-          "text": "Air 2–5 °C. Lake 9 °C.",
+          "text": "Air 1–5 °C. Lake 9 °C.",
           "from": null,
           "to": null
         }
@@ -145,25 +145,22 @@
       "facts": {
         "window": "07:55–16:45",
         "mood": "mixed",
-        "tmin": 1.5,
-        "tmax": 4.6,
+        "tmin": 1.2,
+        "tmax": 5.0,
         "wind": [
-          1,
-          2
+          0,
+          3
         ],
-        "gust_max": 6,
+        "gust_max": 8,
         "uv_max": 1.8,
         "aqi_max": 42,
-        "lake": 9.4,
-        "ok_share": 0.7,
+        "lake": 9.3,
+        "ok_share": 0.6,
         "sun_share": 0.0
-      }
+      },
+      "model": "claude-opus-5-5"
     }
   },
-  "updated": "2026-11-28T23:08:37+00:00",
-  "slot": "2026-11-28-evening",
-  "fetch_error": {
-    "time": "2026-11-29T04:53:10+00:00",
-    "error": "Prognose nicht geholt: HTTPSConnectionPool(host='api.open-meteo.com', port=443): Read timed out. (read timeout=30)"
-  }
+  "updated": "2026-11-29T05:08:35+00:00",
+  "slot": "2026-11-29-morning"
 }
