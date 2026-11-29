@@ -1,5 +1,5 @@
 {
-  "slot_done": "2026-11-29T11:08:53+00:00",
+  "slot_done": "2026-11-29T16:52:40+00:00",
   "days": {
     "2026-11-29": {
       "headline": "Glassy Sunday afternoon, go pumping!",
@@ -92,16 +92,16 @@
       "model": "claude-opus-5-5"
     },
     "2026-12-01": {
-      "headline": "Misty Tuesday, glassy water underneath",
-      "subline": "Fog lifts at 11:00, then dead flat. Air 1–5 °C, lake 9 °C.",
+      "headline": "Foggy start, then dead flat",
+      "subline": "Fog until 11:00, visibility 0.8 km. Best window from 11:00, wind under 5 km/h.",
       "source": "model",
-      "written": "2026-11-29T05:08:35+00:00",
-      "slot": "2026-11-29-morning",
-      "sig": "[\"mixed\", [\"FOG\", \"m\", \"d\"], [\"BEST\", \"d\", \"a\"], [\"FLAT\", \"m\", \"a\"], [\"COLD\", \"\", \"\"]]",
+      "written": "2026-11-29T16:52:40+00:00",
+      "slot": "2026-11-29-evening",
+      "sig": "[\"mixed\", [\"FOG\", \"m\", \"d\"], [\"BEST\", \"d\", \"a\"], [\"FLAT\", \"m\", \"a\"]]",
       "points": [
         {
           "theme": "FOG",
-          "text": "Fog until 11:00, visibility down to 0.1 km.",
+          "text": "Fog until 11:00, visibility down to 0.8 km.",
           "from": "07:55",
           "to": "11:00"
         },
@@ -118,14 +118,8 @@
           "to": "16:45"
         },
         {
-          "theme": "COLD",
-          "text": "Frosty start: 1 °C.",
-          "from": null,
-          "to": null
-        },
-        {
           "theme": "TEMP",
-          "text": "Air 1–5 °C. Lake 9 °C.",
+          "text": "Air 3–5 °C. Lake 9 °C.",
           "from": null,
           "to": null
         }
@@ -133,15 +127,15 @@
       "facts": {
         "window": "07:55–16:45",
         "mood": "mixed",
-        "tmin": 1.2,
-        "tmax": 5.0,
+        "tmin": 2.7,
+        "tmax": 5.4,
         "wind": [
           0,
-          3
+          2
         ],
-        "gust_max": 8,
+        "gust_max": 5,
         "uv_max": 1.8,
-        "aqi_max": 42,
+        "aqi_max": 41,
         "lake": 9.3,
         "ok_share": 0.6,
         "sun_share": 0.0
@@ -149,6 +143,6 @@
       "model": "claude-opus-5-5"
     }
   },
-  "updated": "2026-11-29T16:08:37+00:00",
-  "slot": "2026-11-29-midday"
+  "updated": "2026-11-29T16:52:40+00:00",
+  "slot": "2026-11-29-evening"
 }
