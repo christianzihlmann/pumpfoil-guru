@@ -1,5 +1,5 @@
 {
-  "slot_done": "2026-11-30T11:08:37+00:00",
+  "slot_done": "2026-11-30T16:52:36+00:00",
   "days": {
     "2026-11-30": {
       "headline": "Bise all afternoon, choppy Monday",
@@ -41,23 +41,23 @@
       "model": "claude-opus-5-5"
     },
     "2026-12-01": {
-      "headline": "Patchy fog, then glassy all day",
-      "subline": "Fog possible until 10:00, best from 10:00. Wind under 5 km/h, air 3–5 °C.",
+      "headline": "Patchy fog, then flat from eleven",
+      "subline": "Best window from 11:00, wind under 5 km/h. Air 3–5 °C, lake 9 °C.",
       "source": "model",
-      "written": "2026-11-30T11:08:37+00:00",
-      "slot": "2026-11-30-midday",
-      "sig": "[\"mixed\", [\"FOG\", \"m\", \"m\"], [\"BEST\", \"m\", \"a\"], [\"FLAT\", \"m\", \"a\"]]",
+      "written": "2026-11-30T16:52:36+00:00",
+      "slot": "2026-11-30-evening",
+      "sig": "[\"mixed\", [\"FOG\", \"m\", \"d\"], [\"BEST\", \"d\", \"a\"], [\"FLAT\", \"m\", \"a\"]]",
       "points": [
         {
           "theme": "FOG",
-          "text": "Patchy fog possible until 10:00.",
+          "text": "Patchy fog possible until 09:00 and 10:00–11:00.",
           "from": "07:55",
-          "to": "10:00"
+          "to": "11:00"
         },
         {
           "theme": "BEST",
-          "text": "Best window from 10:00.",
-          "from": "10:00",
+          "text": "Best window from 11:00.",
+          "from": "11:00",
           "to": "16:45"
         },
         {
@@ -76,15 +76,15 @@
       "facts": {
         "window": "07:55–16:45",
         "mood": "mixed",
-        "tmin": 2.9,
-        "tmax": 4.9,
+        "tmin": 3.0,
+        "tmax": 5.1,
         "wind": [
           0,
-          3
+          2
         ],
         "gust_max": 5,
         "uv_max": 1.8,
-        "aqi_max": 41,
+        "aqi_max": 42,
         "lake": 9.1,
         "ok_share": 0.7,
         "sun_share": 0.0
@@ -149,6 +149,6 @@
       "model": "claude-opus-5-5"
     }
   },
-  "updated": "2026-11-30T11:08:37+00:00",
-  "slot": "2026-11-30-midday"
+  "updated": "2026-11-30T16:52:36+00:00",
+  "slot": "2026-11-30-evening"
 }
