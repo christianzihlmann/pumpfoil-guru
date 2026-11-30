@@ -1,45 +1,6 @@
 {
   "slot_done": "2026-11-30T16:52:36+00:00",
   "days": {
-    "2026-11-30": {
-      "headline": "Bise all afternoon, choppy Monday",
-      "subline": "8–15 km/h onshore: too much for clean pumping, too little for winging.",
-      "source": "model",
-      "written": "2026-11-30T11:08:37+00:00",
-      "slot": "2026-11-30-midday",
-      "sig": "[\"poor\", [\"CHOP\", \"d\", \"a\"]]",
-      "points": [
-        {
-          "theme": "CHOP",
-          "text": "Bise (onshore) for the rest of the day, 8–15 km/h: a bit of chop. Too much for clean pumping, too little for winging.",
-          "from": "12:08",
-          "to": "16:45"
-        },
-        {
-          "theme": "TEMP",
-          "text": "Air 5–7 °C. Lake 9 °C.",
-          "from": null,
-          "to": null
-        }
-      ],
-      "facts": {
-        "window": "12:08–16:45",
-        "mood": "poor",
-        "tmin": 4.9,
-        "tmax": 6.6,
-        "wind": [
-          8,
-          15
-        ],
-        "gust_max": 27,
-        "uv_max": 1.7,
-        "aqi_max": 37,
-        "lake": 9.1,
-        "ok_share": 0.0,
-        "sun_share": 0.4
-      },
-      "model": "claude-opus-5-5"
-    },
     "2026-12-01": {
       "headline": "Patchy fog, then flat from eleven",
       "subline": "Best window from 11:00, wind under 5 km/h. Air 3–5 °C, lake 9 °C.",
@@ -147,8 +108,52 @@
         "sun_share": 0.2
       },
       "model": "claude-opus-5-5"
+    },
+    "2026-12-03": {
+      "headline": "Dead Flat Water. Go Pumping!",
+      "subline": "Frosty start: 0 °C.",
+      "source": "placeholder",
+      "written": "2026-11-30T23:08:41+00:00",
+      "slot": null,
+      "sig": null,
+      "points": [
+        {
+          "theme": "FLAT",
+          "text": "Dead flat all day: wind under 5 km/h.",
+          "from": "07:58",
+          "to": "16:44"
+        },
+        {
+          "theme": "COLD",
+          "text": "Frosty start: 0 °C.",
+          "from": null,
+          "to": null
+        },
+        {
+          "theme": "TEMP",
+          "text": "Air 0–5 °C. Lake 9 °C.",
+          "from": null,
+          "to": null
+        }
+      ],
+      "facts": {
+        "window": "07:58–16:44",
+        "mood": "good",
+        "tmin": 0.2,
+        "tmax": 4.8,
+        "wind": [
+          1,
+          4
+        ],
+        "gust_max": 8,
+        "uv_max": 1.7,
+        "aqi_max": 33,
+        "lake": 9.1,
+        "ok_share": 1.0,
+        "sun_share": 0.0
+      }
     }
   },
-  "updated": "2026-11-30T16:52:36+00:00",
+  "updated": "2026-11-30T23:08:41+00:00",
   "slot": "2026-11-30-evening"
 }
