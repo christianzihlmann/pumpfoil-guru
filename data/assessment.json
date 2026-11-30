@@ -1,17 +1,29 @@
 {
-  "slot_done": "2026-11-29T16:52:40+00:00",
+  "slot_done": "2026-11-30T05:08:35+00:00",
   "days": {
     "2026-11-30": {
-      "headline": "Flat morning, Bise by noon",
-      "subline": "Dead flat until 12:00, then Bise at 8–12 km/h brings chop.",
+      "headline": "Patchy fog, then flat till noon",
+      "subline": "Best until 12:00, then Bise at 9–14 km/h brings a bit of chop.",
       "source": "model",
-      "written": "2026-11-28T11:08:54+00:00",
-      "slot": "2026-11-28-midday",
-      "sig": "[\"mixed\", [\"CHOP\", \"d\", \"a\"], [\"FLAT\", \"m\", \"d\"]]",
+      "written": "2026-11-30T05:08:35+00:00",
+      "slot": "2026-11-30-morning",
+      "sig": "[\"mixed\", [\"FOG\", \"m\", \"m\"], [\"BEST\", \"m\", \"d\"], [\"CHOP\", \"d\", \"a\"], [\"FLAT\", \"m\", \"d\"], [\"COLD\", \"\", \"\"]]",
       "points": [
         {
+          "theme": "FOG",
+          "text": "Patchy fog possible until 08:00.",
+          "from": "07:54",
+          "to": "08:00"
+        },
+        {
+          "theme": "BEST",
+          "text": "Best window until 12:00.",
+          "from": "08:00",
+          "to": "12:00"
+        },
+        {
           "theme": "CHOP",
-          "text": "Bise (onshore) from 12:00, 8–12 km/h: a bit of chop. Too much for clean pumping, too little for winging.",
+          "text": "Bise (onshore) from 12:00, 9–14 km/h: a bit of chop. Too much for clean pumping, too little for winging.",
           "from": "12:00",
           "to": "16:45"
         },
@@ -22,8 +34,14 @@
           "to": "12:00"
         },
         {
+          "theme": "COLD",
+          "text": "Frosty start: 2 °C.",
+          "from": null,
+          "to": null
+        },
+        {
           "theme": "TEMP",
-          "text": "Air 3–6 °C. Lake 10 °C.",
+          "text": "Air 2–7 °C. Lake 9 °C.",
           "from": null,
           "to": null
         }
@@ -31,18 +49,18 @@
       "facts": {
         "window": "07:54–16:45",
         "mood": "mixed",
-        "tmin": 2.8,
-        "tmax": 6.5,
+        "tmin": 1.9,
+        "tmax": 7.0,
         "wind": [
-          1,
-          12
+          0,
+          14
         ],
-        "gust_max": 24,
-        "uv_max": 0.3,
-        "aqi_max": 25,
-        "lake": 9.6,
-        "ok_share": 0.5,
-        "sun_share": 0.5
+        "gust_max": 25,
+        "uv_max": 1.4,
+        "aqi_max": 37,
+        "lake": 9.1,
+        "ok_share": 0.4,
+        "sun_share": 0.1
       },
       "model": "claude-opus-5-5"
     },
@@ -99,11 +117,11 @@
     },
     "2026-12-02": {
       "headline": "Dead Flat Water. Go Pumping!",
-      "subline": "Frosty start: -1 °C.",
-      "source": "placeholder",
-      "written": "2026-11-29T23:08:35+00:00",
-      "slot": null,
-      "sig": null,
+      "subline": "Frosty start at -1 °C, air up to 6 °C, lake 9 °C.",
+      "source": "model",
+      "written": "2026-11-30T05:08:35+00:00",
+      "slot": "2026-11-30-morning",
+      "sig": "[\"good\", [\"FLAT\", \"m\", \"a\"], [\"COLD\", \"\", \"\"]]",
       "points": [
         {
           "theme": "FLAT",
@@ -128,24 +146,21 @@
         "window": "07:56–16:44",
         "mood": "good",
         "tmin": -0.7,
-        "tmax": 5.6,
+        "tmax": 6.3,
         "wind": [
           0,
           4
         ],
-        "gust_max": 7,
+        "gust_max": 8,
         "uv_max": 1.8,
         "aqi_max": 32,
-        "lake": 9.2,
+        "lake": 9.1,
         "ok_share": 1.0,
-        "sun_share": 0.7
-      }
+        "sun_share": 0.8
+      },
+      "model": "claude-opus-5-5"
     }
   },
-  "updated": "2026-11-30T03:08:51+00:00",
-  "slot": "2026-11-29-evening",
-  "fetch_error": {
-    "time": "2026-11-30T04:53:13+00:00",
-    "error": "Prognose nicht geholt: HTTPSConnectionPool(host='api.open-meteo.com', port=443): Read timed out. (read timeout=30)"
-  }
+  "updated": "2026-11-30T05:08:35+00:00",
+  "slot": "2026-11-30-morning"
 }
