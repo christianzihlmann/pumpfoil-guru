@@ -154,10 +154,6 @@
       }
     }
   },
-  "updated": "2026-11-30T23:08:41+00:00",
-  "slot": "2026-11-30-evening",
-  "fetch_error": {
-    "time": "2026-12-01T03:09:13+00:00",
-    "error": "Prognose nicht geholt: HTTPSConnectionPool(host='api.open-meteo.com', port=443): Read timed out. (read timeout=30)"
-  }
+  "updated": "2026-12-01T03:53:14+00:00",
+  "slot": "2026-11-30-evening"
 }
