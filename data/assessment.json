@@ -1,5 +1,5 @@
 {
-  "slot_done": "2026-12-01T11:08:38+00:00",
+  "slot_done": "2026-12-01T16:52:33+00:00",
   "days": {
     "2026-12-01": {
       "headline": "Calm Tuesday, flat till sunset",
@@ -143,6 +143,6 @@
       "model": "claude-opus-5-5"
     }
   },
-  "updated": "2026-12-01T13:53:04+00:00",
-  "slot": "2026-12-01-midday"
+  "updated": "2026-12-01T16:52:33+00:00",
+  "slot": "2026-12-01-evening"
 }
