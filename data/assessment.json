@@ -1,45 +1,6 @@
 {
   "slot_done": "2026-12-01T16:52:33+00:00",
   "days": {
-    "2026-12-01": {
-      "headline": "Calm Tuesday, flat till sunset",
-      "subline": "Wind under 5 km/h, air 4–5 °C, lake 9 °C. Go pumping!",
-      "source": "model",
-      "written": "2026-12-01T11:08:38+00:00",
-      "slot": "2026-12-01-midday",
-      "sig": "[\"good\", [\"FLAT\", \"d\", \"a\"]]",
-      "points": [
-        {
-          "theme": "FLAT",
-          "text": "Dead flat for the rest of the day: wind under 5 km/h.",
-          "from": "12:08",
-          "to": "16:45"
-        },
-        {
-          "theme": "TEMP",
-          "text": "Air 4–5 °C. Lake 9 °C.",
-          "from": null,
-          "to": null
-        }
-      ],
-      "facts": {
-        "window": "12:08–16:45",
-        "mood": "good",
-        "tmin": 4.1,
-        "tmax": 4.7,
-        "wind": [
-          2,
-          2
-        ],
-        "gust_max": 6,
-        "uv_max": 1.9,
-        "aqi_max": 42,
-        "lake": 9.1,
-        "ok_share": 1.0,
-        "sun_share": 0.0
-      },
-      "model": "claude-opus-5-5"
-    },
     "2026-12-02": {
       "headline": "Frosty fog, flat water waiting",
       "subline": "Visibility down to 0.1 km until 11:00, then dead flat. Starts at -1 °C.",
@@ -141,8 +102,52 @@
         "sun_share": 0.0
       },
       "model": "claude-opus-5-5"
+    },
+    "2026-12-04": {
+      "headline": "Dead Flat Water. Go Pumping!",
+      "subline": "Frosty start: 0 °C.",
+      "source": "placeholder",
+      "written": "2026-12-01T23:08:39+00:00",
+      "slot": null,
+      "sig": null,
+      "points": [
+        {
+          "theme": "FLAT",
+          "text": "Dead flat all day: wind under 5 km/h.",
+          "from": "07:59",
+          "to": "16:43"
+        },
+        {
+          "theme": "COLD",
+          "text": "Frosty start: 0 °C.",
+          "from": null,
+          "to": null
+        },
+        {
+          "theme": "TEMP",
+          "text": "Air 0–4 °C. Lake 9 °C.",
+          "from": null,
+          "to": null
+        }
+      ],
+      "facts": {
+        "window": "07:59–16:43",
+        "mood": "good",
+        "tmin": 0.5,
+        "tmax": 4.3,
+        "wind": [
+          0,
+          3
+        ],
+        "gust_max": 7,
+        "uv_max": 1.8,
+        "aqi_max": 48,
+        "lake": 9.0,
+        "ok_share": 1.0,
+        "sun_share": 0.0
+      }
     }
   },
-  "updated": "2026-12-01T16:52:33+00:00",
+  "updated": "2026-12-01T23:08:39+00:00",
   "slot": "2026-12-01-evening"
 }
