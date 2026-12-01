@@ -143,10 +143,6 @@
       "model": "claude-opus-5-5"
     }
   },
-  "updated": "2026-12-01T11:08:38+00:00",
-  "slot": "2026-12-01-midday",
-  "fetch_error": {
-    "time": "2026-12-01T13:08:38+00:00",
-    "error": "Prognose nicht geholt: 503 Server Error: Service Unavailable for url: https://api.open-meteo.com/v1/forecast?latitude=46.8261&longitude=7.1256&hourly=temperature_2m,weather_code,visibility,precipitation,wind_speed_10m,wind_direction_10m,wind_gusts_10m,uv_index&daily=sunrise,sunset&timezone=Europe/Zu"
-  }
+  "updated": "2026-12-01T13:53:04+00:00",
+  "slot": "2026-12-01-midday"
 }
