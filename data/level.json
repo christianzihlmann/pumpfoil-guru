@@ -2,7 +2,7 @@
   "source": "Groupe E — Seepegel-Prognose Schiffenensee",
   "source_url": "https://www.groupe-e.ch/de/ueber-groupe-e/wasserstand-seen/schiffenen",
   "kind": "forecast_band",
-  "fetched": "2026-12-02T03:52:26+00:00",
+  "fetched": "2026-12-02T04:08:31+00:00",
   "forecast": [
     {
       "date": "02.12.2026",
@@ -11,17 +11,17 @@
     },
     {
       "date": "03.12.2026",
-      "min": 530.23,
+      "min": 530.22,
       "max": 530.69
     },
     {
       "date": "04.12.2026",
       "min": 530.21,
-      "max": 530.66
+      "max": 530.65
     },
     {
       "date": "05.12.2026",
-      "min": 530.3,
+      "min": 530.29,
       "max": 530.66
     }
   ],
@@ -36,17 +36,17 @@
     "name": "Saane – Laupen",
     "unit": "m3/s",
     "flow": 9.67,
-    "time": "2026-12-02T03:40:00+00:00",
+    "time": "2026-12-02T04:00:00+00:00",
     "stats": {
-      "n": 4579,
+      "n": 4580,
       "days": 101.5,
       "enough": true,
       "min": 6.75,
       "p10": 7.11,
       "p25": 7.39,
       "median": 8.29,
-      "p75": 17.34,
-      "p90": 102.7,
+      "p75": 17.33,
+      "p90": 102.68,
       "max": 156.22
     }
   },
@@ -57,22 +57,22 @@
     "wind_model": null,
     "gust_model": null,
     "wind_dir_model": null,
-    "wind_measured": 0.4,
-    "gust_measured": 1.1,
-    "wind_dir_measured": 188.0,
-    "temp_measured": -1.6,
+    "wind_measured": 1.1,
+    "gust_measured": 2.9,
+    "wind_dir_measured": 195.0,
+    "temp_measured": -1.9,
     "radiation_measured": 6.0,
-    "vario_grid": 3.99,
-    "vario_total": 15.94,
+    "vario_grid": 5.24,
+    "vario_total": 17.19,
     "vario_unit": "Rp/kWh",
     "vario_source": "Groupe E VARIO, dynamischer Tarif, viertelstuendlich, Vortag publiziert",
     "measured_station": "GRA Fribourg/Grangeneuve, 8.7 km",
-    "time": "2026-12-02T03:53:01+00:00"
+    "time": "2026-12-02T04:09:05+00:00"
   },
   "water": {
     "station": "2467",
     "name": "Saane – Gümmenen",
-    "temperature": 6.81,
+    "temperature": 6.77,
     "height": 470.37,
     "note": "Flusstemperatur unterhalb der Staumauer, nicht die Seetemperatur"
   },
@@ -87,8 +87,8 @@
   "sense": {
     "station": "2179",
     "name": "Sense – Thörishaus",
-    "flow": 3.43,
-    "temperature": 4.79,
+    "flow": 3.41,
+    "temperature": 4.72,
     "note": "mündet unterhalb der Staumauer, aber oberhalb von Laupen — in q2215 enthalten, war nie im See"
   },
   "sarine": {
@@ -97,14 +97,14 @@
     "height": 532.27,
     "flow": 25.17,
     "stats": {
-      "n": 4578,
+      "n": 4579,
       "days": 100.8,
       "enough": true,
       "min": 4.22,
       "p10": 4.59,
       "p25": 4.73,
       "median": 5.07,
-      "p75": 32.98,
+      "p75": 32.95,
       "p90": 56.9,
       "max": 217.43
     },
