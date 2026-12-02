@@ -2,27 +2,27 @@
   "source": "Groupe E — Seepegel-Prognose Schiffenensee",
   "source_url": "https://www.groupe-e.ch/de/ueber-groupe-e/wasserstand-seen/schiffenen",
   "kind": "forecast_band",
-  "fetched": "2026-12-02T15:52:31+00:00",
+  "fetched": "2026-12-02T16:08:29+00:00",
   "forecast": [
     {
       "date": "02.12.2026",
-      "min": 530.18,
+      "min": 530.21,
       "max": 530.43
     },
     {
       "date": "03.12.2026",
-      "min": 530.16,
-      "max": 530.64
+      "min": 530.21,
+      "max": 530.67
     },
     {
       "date": "04.12.2026",
-      "min": 530.11,
-      "max": 530.58
+      "min": 530.05,
+      "max": 530.64
     },
     {
       "date": "05.12.2026",
-      "min": 530.19,
-      "max": 530.45
+      "min": 530.13,
+      "max": 530.39
     }
   ],
   "manual": {
@@ -35,28 +35,69 @@
     "station": "2215",
     "name": "Saane – Laupen",
     "unit": "m3/s",
-    "flow": 15.17,
-    "time": "2026-12-02T15:00:00+00:00",
+    "flow": 102.25,
+    "time": "2026-12-02T16:00:00+00:00",
     "stats": {
-      "n": 4602,
+      "n": 4603,
       "days": 102.0,
       "enough": true,
       "min": 6.75,
       "p10": 7.11,
       "p25": 7.39,
       "median": 8.33,
-      "p75": 17.47,
-      "p90": 103.06,
+      "p75": 17.49,
+      "p90": 103.03,
       "max": 156.22
     }
+  },
+  "air": {
+    "source": "Open-Meteo (Modell) + MeteoSchweiz GRA (Messung)",
+    "uv_index": null,
+    "european_aqi": 42.0,
+    "wind_model": null,
+    "gust_model": null,
+    "wind_dir_model": null,
+    "wind_measured": 2.9,
+    "gust_measured": 4.3,
+    "wind_dir_measured": 22.0,
+    "temp_measured": 3.2,
+    "radiation_measured": 12.0,
+    "vario_grid": 17.71,
+    "vario_total": 34.36,
+    "vario_unit": "Rp/kWh",
+    "vario_source": "Groupe E VARIO, dynamischer Tarif, viertelstuendlich, Vortag publiziert",
+    "measured_station": "GRA Fribourg/Grangeneuve, 8.7 km",
+    "time": "2026-12-02T16:09:03+00:00"
+  },
+  "water": {
+    "station": "2467",
+    "name": "Saane – Gümmenen",
+    "temperature": 7.82,
+    "height": 471.35,
+    "note": "Flusstemperatur unterhalb der Staumauer, nicht die Seetemperatur"
+  },
+  "lake": {
+    "source": "schiffenen.guru (appery.ch) — eigener Sensor am See",
+    "source_url": "https://www.schiffenen.guru",
+    "temperature": 9.0,
+    "time": "2026-12-02T12:46:06.582Z",
+    "battery_v": 3.666,
+    "note": "Oberflaechentemperatur des Sees, mit Erlaubnis von appery.ch"
+  },
+  "sense": {
+    "station": "2179",
+    "name": "Sense – Thörishaus",
+    "flow": 3.33,
+    "temperature": 4.71,
+    "note": "mündet unterhalb der Staumauer, aber oberhalb von Laupen — in q2215 enthalten, war nie im See"
   },
   "sarine": {
     "station": "2119",
     "name": "Sarine – Fribourg",
     "height": 532.54,
-    "flow": 56.9,
+    "flow": 57.03,
     "stats": {
-      "n": 4601,
+      "n": 4602,
       "days": 101.3,
       "enough": true,
       "min": 4.22,
@@ -68,51 +109,6 @@
       "max": 217.43
     },
     "note": "oberhalb des Sees; Pegel in m ü. M., noch nicht kalibriert"
-  },
-  "water": {
-    "station": "2467",
-    "name": "Saane – Gümmenen",
-    "temperature": 7.65,
-    "height": 470.36,
-    "note": "Flusstemperatur unterhalb der Staumauer, nicht die Seetemperatur"
-  },
-  "air": {
-    "source": "Open-Meteo (Modell) + MeteoSchweiz GRA (Messung)",
-    "uv_index": 0.3,
-    "european_aqi": 41.0,
-    "wind_model": 1.4,
-    "gust_model": 4.0,
-    "wind_dir_model": 90.0,
-    "wind_measured": 2.2,
-    "gust_measured": 3.6,
-    "wind_dir_measured": 4.0,
-    "temp_measured": 5.4,
-    "radiation_measured": 107.0,
-    "vario_grid": 11.92,
-    "vario_total": 23.87,
-    "vario_unit": "Rp/kWh",
-    "vario_source": "Groupe E VARIO, dynamischer Tarif, viertelstuendlich, Vortag publiziert",
-    "measured_station": "GRA Fribourg/Grangeneuve, 8.7 km",
-    "time": "2026-12-02T15:08:26+00:00"
-  },
-  "sense": {
-    "station": "2179",
-    "name": "Sense – Thörishaus",
-    "flow": 3.33,
-    "temperature": 4.71,
-    "note": "mündet unterhalb der Staumauer, aber oberhalb von Laupen — in q2215 enthalten, war nie im See"
-  },
-  "lake": {
-    "source": "schiffenen.guru (appery.ch) — eigener Sensor am See",
-    "source_url": "https://www.schiffenen.guru",
-    "temperature": 9.0,
-    "time": "2026-12-02T12:46:06.582Z",
-    "battery_v": 3.666,
-    "note": "Oberflaechentemperatur des Sees, mit Erlaubnis von appery.ch"
-  },
-  "hydro_error": {
-    "time": "2026-12-02T15:52:53+00:00",
-    "error": "403 Client Error: Forbidden for url: https://api.existenz.ch/apiv1/hydro/latest?locations=2119,2215,2467,2179&parameters=height,flow,temperature&app=pumpfoil.guru&version=1.0"
   },
   "rowing": {
     "source": "https://aviron-vevey.ch/calendrier-competition/",
@@ -160,9 +156,5 @@
   "actual_daily": {
     "30.11.2026": 530.5,
     "01.12.2026": 530.29
-  },
-  "rain_error": {
-    "time": "2026-12-02T15:52:54+00:00",
-    "error": "Expecting value: line 1 column 1 (char 0)"
   }
 }
