@@ -1,45 +1,6 @@
 {
   "slot_done": "2026-12-02T16:52:29+00:00",
   "days": {
-    "2026-12-02": {
-      "headline": "Flat calm Wednesday, go pump it",
-      "subline": "Wind under 5 km/h until sunset. Air 3–5 °C, lake 9 °C.",
-      "source": "model",
-      "written": "2026-12-02T11:08:34+00:00",
-      "slot": "2026-12-02-midday",
-      "sig": "[\"good\", [\"FLAT\", \"d\", \"a\"]]",
-      "points": [
-        {
-          "theme": "FLAT",
-          "text": "Dead flat for the rest of the day: wind under 5 km/h.",
-          "from": "12:08",
-          "to": "16:44"
-        },
-        {
-          "theme": "TEMP",
-          "text": "Air 3–5 °C. Lake 9 °C.",
-          "from": null,
-          "to": null
-        }
-      ],
-      "facts": {
-        "window": "12:08–16:44",
-        "mood": "good",
-        "tmin": 2.9,
-        "tmax": 5.1,
-        "wind": [
-          1,
-          2
-        ],
-        "gust_max": 6,
-        "uv_max": 1.9,
-        "aqi_max": 39,
-        "lake": 8.9,
-        "ok_share": 1.0,
-        "sun_share": 0.0
-      },
-      "model": "claude-opus-5-5"
-    },
     "2026-12-03": {
       "headline": "Glassy all day. Go Pumping!",
       "subline": "Frosty -0 °C start, wind under 5 km/h all day, lake 9 °C.",
@@ -135,8 +96,64 @@
         "sun_share": 0.0
       },
       "model": "claude-opus-5-5"
+    },
+    "2026-12-05": {
+      "headline": "Ice, ice baby.",
+      "subline": "Fog until 15:00, visibility down to 0.1 km.",
+      "source": "placeholder",
+      "written": "2026-12-02T23:08:35+00:00",
+      "slot": null,
+      "sig": null,
+      "points": [
+        {
+          "theme": "ICE",
+          "text": "Freezing: 0 °C at most.",
+          "from": null,
+          "to": null
+        },
+        {
+          "theme": "FOG",
+          "text": "Fog until 15:00, visibility down to 0.1 km.",
+          "from": "08:00",
+          "to": "15:00"
+        },
+        {
+          "theme": "CHOP",
+          "text": "Bise (onshore) 12:00–13:00 and from 16:00, 6 km/h: a bit of chop. Too much for clean pumping, too little for winging.",
+          "from": "12:00",
+          "to": "16:43"
+        },
+        {
+          "theme": "FLAT",
+          "text": "Dead flat until 12:00 and 13:00–16:00: wind under 5 km/h.",
+          "from": "08:00",
+          "to": "16:00"
+        },
+        {
+          "theme": "TEMP",
+          "text": "Air -1–0 °C. Lake 9 °C.",
+          "from": null,
+          "to": null
+        }
+      ],
+      "facts": {
+        "window": "08:00–16:43",
+        "mood": "poor",
+        "tmin": -1.3,
+        "tmax": 0.0,
+        "wind": [
+          3,
+          6
+        ],
+        "gust_max": 13,
+        "uv_max": 1.8,
+        "aqi_max": 44,
+        "lake": 8.8,
+        "ok_share": 0.11,
+        "sun_share": 0.0
+      }
     }
   },
-  "updated": "2026-12-02T16:52:29+00:00",
+  "updated": "2026-12-02T23:08:35+00:00",
   "slot": "2026-12-02-evening"
 }
