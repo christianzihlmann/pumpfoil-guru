@@ -1,14 +1,26 @@
 {
-  "slot_done": "2026-12-02T16:52:29+00:00",
+  "slot_done": "2026-12-03T04:52:30+00:00",
   "days": {
     "2026-12-03": {
-      "headline": "Glassy all day. Go Pumping!",
-      "subline": "Frosty -0 °C start, wind under 5 km/h all day, lake 9 °C.",
+      "headline": "Frosty fog, glassy from noon",
+      "subline": "Patchy fog possible until 12:00, then dead flat. Air -2–3 °C, lake 9 °C.",
       "source": "model",
-      "written": "2026-12-02T16:52:29+00:00",
-      "slot": "2026-12-02-evening",
-      "sig": "[\"good\", [\"FLAT\", \"m\", \"a\"], [\"COLD\", \"\", \"\"]]",
+      "written": "2026-12-03T04:52:30+00:00",
+      "slot": "2026-12-03-morning",
+      "sig": "[\"mixed\", [\"FOG\", \"m\", \"d\"], [\"BEST\", \"d\", \"a\"], [\"FLAT\", \"m\", \"a\"], [\"COLD\", \"\", \"\"]]",
       "points": [
+        {
+          "theme": "FOG",
+          "text": "Patchy fog possible until 12:00.",
+          "from": "07:58",
+          "to": "12:00"
+        },
+        {
+          "theme": "BEST",
+          "text": "Best window from 12:00.",
+          "from": "12:00",
+          "to": "16:44"
+        },
         {
           "theme": "FLAT",
           "text": "Dead flat all day: wind under 5 km/h.",
@@ -17,31 +29,31 @@
         },
         {
           "theme": "COLD",
-          "text": "Frosty start: -0 °C.",
+          "text": "Frosty start: -2 °C.",
           "from": null,
           "to": null
         },
         {
           "theme": "TEMP",
-          "text": "Air -0–5 °C. Lake 9 °C.",
+          "text": "Air -2–3 °C. Lake 9 °C.",
           "from": null,
           "to": null
         }
       ],
       "facts": {
         "window": "07:58–16:44",
-        "mood": "good",
-        "tmin": -0.2,
-        "tmax": 4.9,
+        "mood": "mixed",
+        "tmin": -1.9,
+        "tmax": 2.6,
         "wind": [
-          1,
+          0,
           3
         ],
-        "gust_max": 5,
+        "gust_max": 6,
         "uv_max": 1.4,
         "aqi_max": 44,
-        "lake": 8.9,
-        "ok_share": 1.0,
+        "lake": 8.8,
+        "ok_share": 0.5,
         "sun_share": 0.0
       },
       "model": "claude-opus-5-5"
@@ -98,12 +110,12 @@
       "model": "claude-opus-5-5"
     },
     "2026-12-05": {
-      "headline": "Ice, ice baby.",
-      "subline": "Fog until 15:00, visibility down to 0.1 km.",
-      "source": "placeholder",
-      "written": "2026-12-02T23:08:35+00:00",
-      "slot": null,
-      "sig": null,
+      "headline": "Freezing and foggy Saturday",
+      "subline": "Fog until 15:00, visibility down to 0.1 km. Bise chop 12:00–13:00 and from 16:00.",
+      "source": "model",
+      "written": "2026-12-03T04:52:30+00:00",
+      "slot": "2026-12-03-morning",
+      "sig": "[\"poor\", [\"ICE\", \"\", \"\"], [\"FOG\", \"m\", \"a\"], [\"CHOP\", \"d\", \"a\"], [\"FLAT\", \"m\", \"a\"]]",
       "points": [
         {
           "theme": "ICE",
@@ -151,9 +163,10 @@
         "lake": 8.8,
         "ok_share": 0.11,
         "sun_share": 0.0
-      }
+      },
+      "model": "claude-opus-5-5"
     }
   },
-  "updated": "2026-12-03T00:52:31+00:00",
-  "slot": "2026-12-02-evening"
+  "updated": "2026-12-03T04:52:30+00:00",
+  "slot": "2026-12-03-morning"
 }
