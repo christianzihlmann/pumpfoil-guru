@@ -1,63 +1,6 @@
 {
   "slot_done": "2026-12-05T16:36:36+00:00",
   "days": {
-    "2026-12-05": {
-      "headline": "Freezing Saturday, patchy fog lingering",
-      "subline": "Flat until 13:00 and 14:00–15:00, Bise chop in between and after.",
-      "source": "model",
-      "written": "2026-12-05T11:08:32+00:00",
-      "slot": "2026-12-05-midday",
-      "sig": "[\"poor\", [\"ICE\", \"\", \"\"], [\"FOG\", \"d\", \"a\"], [\"CHOP\", \"d\", \"a\"], [\"FLAT\", \"d\", \"a\"]]",
-      "points": [
-        {
-          "theme": "ICE",
-          "text": "Freezing: 1 °C at most.",
-          "from": null,
-          "to": null
-        },
-        {
-          "theme": "FOG",
-          "text": "Patchy fog possible until 15:00.",
-          "from": "12:08",
-          "to": "15:00"
-        },
-        {
-          "theme": "CHOP",
-          "text": "Bise (onshore) 13:00–14:00 and from 15:00, 7 km/h: a bit of chop. Too much for clean pumping, too little for winging.",
-          "from": "13:00",
-          "to": "16:43"
-        },
-        {
-          "theme": "FLAT",
-          "text": "Dead flat until 13:00 and 14:00–15:00: wind under 5 km/h.",
-          "from": "12:08",
-          "to": "15:00"
-        },
-        {
-          "theme": "TEMP",
-          "text": "Air 0–1 °C. Lake 8 °C.",
-          "from": null,
-          "to": null
-        }
-      ],
-      "facts": {
-        "window": "12:08–16:43",
-        "mood": "poor",
-        "tmin": 0.2,
-        "tmax": 1.4,
-        "wind": [
-          3,
-          7
-        ],
-        "gust_max": 13,
-        "uv_max": 1.8,
-        "aqi_max": 45,
-        "lake": 8.4,
-        "ok_share": 0.0,
-        "sun_share": 0.0
-      },
-      "model": "claude-opus-5-5"
-    },
     "2026-12-06": {
       "headline": "Ice cold Sunday, thick fog",
       "subline": "Fog until 13:00 and back from 16:00, Bise chop 12:00–13:00.",
@@ -171,8 +114,52 @@
         "sun_share": 0.0
       },
       "model": "claude-opus-5-5"
+    },
+    "2026-12-08": {
+      "headline": "Dead Flat Water. Go Pumping!",
+      "subline": "Frosty start: -3 °C.",
+      "source": "placeholder",
+      "written": "2026-12-05T23:08:37+00:00",
+      "slot": null,
+      "sig": null,
+      "points": [
+        {
+          "theme": "FLAT",
+          "text": "Dead flat all day: wind under 5 km/h.",
+          "from": "08:03",
+          "to": "16:43"
+        },
+        {
+          "theme": "COLD",
+          "text": "Frosty start: -3 °C.",
+          "from": null,
+          "to": null
+        },
+        {
+          "theme": "TEMP",
+          "text": "Air -3–2 °C. Lake 8 °C.",
+          "from": null,
+          "to": null
+        }
+      ],
+      "facts": {
+        "window": "08:03–16:43",
+        "mood": "good",
+        "tmin": -2.6,
+        "tmax": 2.1,
+        "wind": [
+          0,
+          4
+        ],
+        "gust_max": 10,
+        "uv_max": 1.4,
+        "aqi_max": 44,
+        "lake": 8.3,
+        "ok_share": 1.0,
+        "sun_share": 0.0
+      }
     }
   },
-  "updated": "2026-12-05T22:52:29+00:00",
+  "updated": "2026-12-05T23:08:37+00:00",
   "slot": "2026-12-05-evening"
 }
