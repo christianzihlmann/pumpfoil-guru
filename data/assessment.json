@@ -1,69 +1,6 @@
 {
   "slot_done": "2026-12-06T16:52:34+00:00",
   "days": {
-    "2026-12-06": {
-      "headline": "Freezing Sunday, snow until one",
-      "subline": "Flat until 13:00, then a light Bise chop and patchy fog 14:00–15:00.",
-      "source": "model",
-      "written": "2026-12-06T11:08:36+00:00",
-      "slot": "2026-12-06-midday",
-      "sig": "[\"poor\", [\"ICE\", \"\", \"\"], [\"FOG\", \"a\", \"a\"], [\"SNOW\", \"d\", \"d\"], [\"CHOP\", \"d\", \"a\"], [\"FLAT\", \"d\", \"d\"]]",
-      "points": [
-        {
-          "theme": "ICE",
-          "text": "Freezing: 0 °C at most.",
-          "from": null,
-          "to": null
-        },
-        {
-          "theme": "FOG",
-          "text": "Patchy fog possible 14:00–15:00.",
-          "from": "14:00",
-          "to": "15:00"
-        },
-        {
-          "theme": "SNOW",
-          "text": "Snow until 13:00.",
-          "from": "12:08",
-          "to": "13:00"
-        },
-        {
-          "theme": "CHOP",
-          "text": "Bise (onshore) from 13:00, 7 km/h: a bit of chop. Too much for clean pumping, too little for winging.",
-          "from": "13:00",
-          "to": "16:43"
-        },
-        {
-          "theme": "FLAT",
-          "text": "Dead flat until 13:00: wind under 5 km/h.",
-          "from": "12:08",
-          "to": "13:00"
-        },
-        {
-          "theme": "TEMP",
-          "text": "Air 0 °C. Lake 8 °C.",
-          "from": null,
-          "to": null
-        }
-      ],
-      "facts": {
-        "window": "12:08–16:43",
-        "mood": "poor",
-        "tmin": -0.4,
-        "tmax": 0.2,
-        "wind": [
-          5,
-          7
-        ],
-        "gust_max": 13,
-        "uv_max": 1.7,
-        "aqi_max": 48,
-        "lake": 8.1,
-        "ok_share": 0.0,
-        "sun_share": 0.0
-      },
-      "model": "claude-opus-5-5"
-    },
     "2026-12-07": {
       "headline": "Frozen and foggy Bise Monday",
       "subline": "Fog until 14:00 and from 15:00. Dead flat 12:00–14:00, Bise chop otherwise.",
@@ -171,8 +108,70 @@
         "sun_share": 0.0
       },
       "model": "claude-opus-5-5"
+    },
+    "2026-12-09": {
+      "headline": "Snow on the lake.",
+      "subline": "Best window until 10:00.",
+      "source": "placeholder",
+      "written": "2026-12-06T23:08:38+00:00",
+      "slot": null,
+      "sig": null,
+      "points": [
+        {
+          "theme": "SNOW",
+          "text": "Snow 10:00–11:00.",
+          "from": "10:00",
+          "to": "11:00"
+        },
+        {
+          "theme": "BEST",
+          "text": "Best window until 10:00.",
+          "from": "08:04",
+          "to": "10:00"
+        },
+        {
+          "theme": "FLAT",
+          "text": "Flat water all day: 6–11 km/h, no chop at the dock.",
+          "from": "08:04",
+          "to": "16:42"
+        },
+        {
+          "theme": "RAIN",
+          "text": "Changeable: showers 11:00–15:00 and from 16:00, dry in between.",
+          "from": "11:00",
+          "to": "16:42"
+        },
+        {
+          "theme": "COLD",
+          "text": "Frosty start: 1 °C.",
+          "from": null,
+          "to": null
+        },
+        {
+          "theme": "TEMP",
+          "text": "Air 1–4 °C. Lake 8 °C.",
+          "from": null,
+          "to": null
+        }
+      ],
+      "facts": {
+        "window": "08:04–16:42",
+        "mood": "mixed",
+        "tmin": 0.9,
+        "tmax": 3.9,
+        "wind": [
+          6,
+          11
+        ],
+        "gust_max": 25,
+        "uv_max": 0.9,
+        "aqi_max": 38,
+        "lake": 8.1,
+        "ok_share": 0.33,
+        "sun_share": 0.0
+      }
     }
   },
-  "updated": "2026-12-06T16:52:34+00:00",
+  "updated": "2026-12-06T23:08:38+00:00",
   "slot": "2026-12-06-evening"
 }

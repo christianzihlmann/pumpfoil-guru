@@ -2,27 +2,27 @@
   "source": "Groupe E — Seepegel-Prognose Schiffenensee",
   "source_url": "https://www.groupe-e.ch/de/ueber-groupe-e/wasserstand-seen/schiffenen",
   "kind": "forecast_band",
-  "fetched": "2026-12-06T22:52:20+00:00",
+  "fetched": "2026-12-06T23:08:24+00:00",
   "forecast": [
     {
-      "date": "06.12.2026",
-      "min": 529.78,
-      "max": 530.13
-    },
-    {
       "date": "07.12.2026",
-      "min": 529.18,
-      "max": 529.77
+      "min": 529.22,
+      "max": 529.8
     },
     {
       "date": "08.12.2026",
-      "min": 529.02,
-      "max": 529.56
+      "min": 529.06,
+      "max": 529.59
     },
     {
       "date": "09.12.2026",
-      "min": 528.85,
-      "max": 529.48
+      "min": 528.89,
+      "max": 529.52
+    },
+    {
+      "date": "10.12.2026",
+      "min": 529.0,
+      "max": 529.38
     }
   ],
   "manual": {
@@ -35,10 +35,10 @@
     "station": "2215",
     "name": "Saane – Laupen",
     "unit": "m3/s",
-    "flow": 88.96,
-    "time": "2026-12-06T22:40:00+00:00",
+    "flow": 88.83,
+    "time": "2026-12-06T22:55:00+00:00",
     "stats": {
-      "n": 4799,
+      "n": 4800,
       "days": 106.3,
       "enough": true,
       "min": 6.75,
@@ -58,8 +58,8 @@
     "gust_model": 9.7,
     "wind_dir_model": 53.0,
     "wind_measured": 4.7,
-    "gust_measured": 6.8,
-    "wind_dir_measured": 2.0,
+    "gust_measured": 6.5,
+    "wind_dir_measured": 12.0,
     "temp_measured": -1.9,
     "radiation_measured": 5.0,
     "vario_grid": 11.97,
@@ -67,7 +67,7 @@
     "vario_unit": "Rp/kWh",
     "vario_source": "Groupe E VARIO, dynamischer Tarif, viertelstuendlich, Vortag publiziert",
     "measured_station": "GRA Fribourg/Grangeneuve, 8.7 km",
-    "time": "2026-12-06T22:52:24+00:00"
+    "time": "2026-12-06T23:08:27+00:00"
   },
   "water": {
     "station": "2467",
@@ -97,14 +97,14 @@
     "height": 532.54,
     "flow": 57.15,
     "stats": {
-      "n": 4798,
+      "n": 4799,
       "days": 105.6,
       "enough": true,
       "min": 4.22,
       "p10": 4.59,
       "p25": 4.73,
       "median": 5.1,
-      "p75": 34.6,
+      "p75": 34.66,
       "p90": 57.15,
       "max": 217.43
     },
@@ -154,7 +154,7 @@
     ]
   },
   "actual_daily": {
-    "04.12.2026": 530.08,
-    "05.12.2026": 529.82
+    "05.12.2026": 529.82,
+    "06.12.2026": 529.98
   }
 }
