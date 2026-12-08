@@ -1,5 +1,5 @@
 {
-  "slot_done": "2026-12-08T11:08:37+00:00",
+  "slot_done": "2026-12-08T16:52:44+00:00",
   "days": {
     "2026-12-08": {
       "headline": "Freezing but dead flat afternoon",
@@ -47,12 +47,12 @@
       "model": "claude-opus-5-5"
     },
     "2026-12-09": {
-      "headline": "Cold, flat Wednesday morning",
-      "subline": "Flat water all day at 2–9 km/h, but rain from 13:00.",
+      "headline": "Ice cold, snow after lunch",
+      "subline": "Flat water all day, snow 13:00–15:00, then rain from 15:00.",
       "source": "model",
-      "written": "2026-12-08T11:08:37+00:00",
-      "slot": "2026-12-08-midday",
-      "sig": "[\"poor\", [\"ICE\", \"\", \"\"], [\"FLAT\", \"m\", \"a\"], [\"RAIN\", \"d\", \"a\"]]",
+      "written": "2026-12-08T16:52:44+00:00",
+      "slot": "2026-12-08-evening",
+      "sig": "[\"poor\", [\"ICE\", \"\", \"\"], [\"SNOW\", \"d\", \"a\"], [\"FLAT\", \"m\", \"a\"], [\"RAIN\", \"a\", \"a\"]]",
       "points": [
         {
           "theme": "ICE",
@@ -61,15 +61,21 @@
           "to": null
         },
         {
+          "theme": "SNOW",
+          "text": "Snow 13:00–15:00.",
+          "from": "13:00",
+          "to": "15:00"
+        },
+        {
           "theme": "FLAT",
-          "text": "Flat water all day: 2–9 km/h, no chop at the dock.",
+          "text": "Flat water all day: 2–10 km/h, no chop at the dock.",
           "from": "08:04",
           "to": "16:42"
         },
         {
           "theme": "RAIN",
-          "text": "Rain from 13:00.",
-          "from": "13:00",
+          "text": "Rain from 15:00.",
+          "from": "15:00",
           "to": "16:42"
         },
         {
@@ -82,15 +88,15 @@
       "facts": {
         "window": "08:04–16:42",
         "mood": "poor",
-        "tmin": -2.3,
-        "tmax": 1.9,
+        "tmin": -2.5,
+        "tmax": 1.5,
         "wind": [
           2,
-          9
+          10
         ],
-        "gust_max": 17,
-        "uv_max": 0.7,
-        "aqi_max": 42,
+        "gust_max": 18,
+        "uv_max": 0.8,
+        "aqi_max": 46,
         "lake": 7.8,
         "ok_share": 0.56,
         "sun_share": 0.0
@@ -98,12 +104,12 @@
       "model": "claude-opus-5-5"
     },
     "2026-12-10": {
-      "headline": "Offshore wind, dry from two",
-      "subline": "Best from 14:00 in a light offshore breeze; strong gusts to 47 from 16:00.",
+      "headline": "Offshore Thursday, gusty from four",
+      "subline": "Best window 11:00–14:00, dry in between showers. Gusts to 47 from 16:00.",
       "source": "model",
-      "written": "2026-12-08T11:08:37+00:00",
-      "slot": "2026-12-08-midday",
-      "sig": "[\"mixed\", [\"OFFSHORE\", \"a\", \"a\"], [\"BEST\", \"a\", \"a\"], [\"OFFSHORE\", \"m\", \"a\"], [\"RAIN\", \"m\", \"a\"]]",
+      "written": "2026-12-08T16:52:44+00:00",
+      "slot": "2026-12-08-evening",
+      "sig": "[\"mixed\", [\"OFFSHORE\", \"a\", \"a\"], [\"BEST\", \"d\", \"a\"], [\"OFFSHORE\", \"m\", \"a\"], [\"RAIN\", \"m\", \"a\"]]",
       "points": [
         {
           "theme": "OFFSHORE",
@@ -113,9 +119,9 @@
         },
         {
           "theme": "BEST",
-          "text": "Best window from 14:00.",
-          "from": "14:00",
-          "to": "16:42"
+          "text": "Best window 11:00–14:00.",
+          "from": "11:00",
+          "to": "14:00"
         },
         {
           "theme": "OFFSHORE",
@@ -125,9 +131,9 @@
         },
         {
           "theme": "RAIN",
-          "text": "Changeable: showers until 10:00 and 11:00–14:00, dry in between.",
+          "text": "Changeable: showers until 11:00 and 14:00–16:00, dry in between.",
           "from": "08:05",
-          "to": "14:00"
+          "to": "16:00"
         },
         {
           "theme": "TEMP",
@@ -139,7 +145,7 @@
       "facts": {
         "window": "08:05–16:42",
         "mood": "mixed",
-        "tmin": 5.2,
+        "tmin": 5.1,
         "tmax": 6.7,
         "wind": [
           14,
@@ -155,6 +161,6 @@
       "model": "claude-opus-5-5"
     }
   },
-  "updated": "2026-12-08T11:08:37+00:00",
-  "slot": "2026-12-08-midday"
+  "updated": "2026-12-08T16:52:44+00:00",
+  "slot": "2026-12-08-evening"
 }
