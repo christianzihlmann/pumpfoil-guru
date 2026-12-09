@@ -1,57 +1,6 @@
 {
   "slot_done": "2026-12-09T16:52:40+00:00",
   "days": {
-    "2026-12-09": {
-      "headline": "Rainy, frosty, but flat Wednesday",
-      "subline": "Flat water at 7–9 km/h, but rain most of the day.",
-      "source": "model",
-      "written": "2026-12-09T11:08:36+00:00",
-      "slot": "2026-12-09-midday",
-      "sig": "[\"poor\", [\"RAIN\", \"d\", \"a\"], [\"FLAT\", \"d\", \"a\"], [\"COLD\", \"\", \"\"]]",
-      "points": [
-        {
-          "theme": "RAIN",
-          "text": "Rain most of the day.",
-          "from": "13:00",
-          "to": "16:42"
-        },
-        {
-          "theme": "FLAT",
-          "text": "Flat water for the rest of the day: 7–9 km/h, no chop at the dock.",
-          "from": "12:08",
-          "to": "16:42"
-        },
-        {
-          "theme": "COLD",
-          "text": "Frosty start: 1 °C.",
-          "from": null,
-          "to": null
-        },
-        {
-          "theme": "TEMP",
-          "text": "Air 1–2 °C. Lake 8 °C.",
-          "from": null,
-          "to": null
-        }
-      ],
-      "facts": {
-        "window": "12:08–16:42",
-        "mood": "poor",
-        "tmin": 0.9,
-        "tmax": 2.4,
-        "wind": [
-          7,
-          9
-        ],
-        "gust_max": 18,
-        "uv_max": 0.8,
-        "aqi_max": 41,
-        "lake": 7.6,
-        "ok_share": 0.2,
-        "sun_share": 0.0
-      },
-      "model": "claude-opus-5-5"
-    },
     "2026-12-10": {
       "headline": "Strong offshore from noon, gusty",
       "subline": "Rain until 11:00, best from 11:00. Gusts to 46 make pumping back tough.",
@@ -165,8 +114,52 @@
         "sun_share": 0.0
       },
       "model": "claude-opus-5-5"
+    },
+    "2026-12-12": {
+      "headline": "Dead Flat Water. Go Pumping!",
+      "subline": "Frosty start: -0 °C.",
+      "source": "placeholder",
+      "written": "2026-12-09T23:08:31+00:00",
+      "slot": null,
+      "sig": null,
+      "points": [
+        {
+          "theme": "FLAT",
+          "text": "Dead flat all day: wind under 5 km/h.",
+          "from": "08:07",
+          "to": "16:42"
+        },
+        {
+          "theme": "COLD",
+          "text": "Frosty start: -0 °C.",
+          "from": null,
+          "to": null
+        },
+        {
+          "theme": "TEMP",
+          "text": "Air -0–3 °C. Lake 8 °C.",
+          "from": null,
+          "to": null
+        }
+      ],
+      "facts": {
+        "window": "08:07–16:42",
+        "mood": "good",
+        "tmin": -0.1,
+        "tmax": 3.2,
+        "wind": [
+          1,
+          3
+        ],
+        "gust_max": 8,
+        "uv_max": 1.7,
+        "aqi_max": 19,
+        "lake": 7.6,
+        "ok_share": 1.0,
+        "sun_share": 1.0
+      }
     }
   },
-  "updated": "2026-12-09T16:52:40+00:00",
+  "updated": "2026-12-09T23:08:31+00:00",
   "slot": "2026-12-09-evening"
 }
