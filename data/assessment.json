@@ -1,41 +1,41 @@
 {
-  "slot_done": "2026-12-08T16:52:44+00:00",
+  "slot_done": "2026-12-09T04:52:43+00:00",
   "days": {
     "2026-12-09": {
-      "headline": "Ice cold, snow after lunch",
-      "subline": "Flat water all day, snow 13:00–15:00, then rain from 15:00.",
+      "headline": "Foggy, frosty, flat Wednesday",
+      "subline": "Fog until 11:00, then flat water before rain from 13:00.",
       "source": "model",
-      "written": "2026-12-08T16:52:44+00:00",
-      "slot": "2026-12-08-evening",
-      "sig": "[\"poor\", [\"ICE\", \"\", \"\"], [\"SNOW\", \"d\", \"a\"], [\"FLAT\", \"m\", \"a\"], [\"RAIN\", \"a\", \"a\"]]",
+      "written": "2026-12-09T04:52:43+00:00",
+      "slot": "2026-12-09-morning",
+      "sig": "[\"poor\", [\"FOG\", \"m\", \"d\"], [\"FLAT\", \"m\", \"a\"], [\"RAIN\", \"d\", \"a\"], [\"COLD\", \"\", \"\"]]",
       "points": [
         {
-          "theme": "ICE",
-          "text": "Freezing: 2 °C at most.",
-          "from": null,
-          "to": null
-        },
-        {
-          "theme": "SNOW",
-          "text": "Snow 13:00–15:00.",
-          "from": "13:00",
-          "to": "15:00"
+          "theme": "FOG",
+          "text": "Fog until 11:00, visibility down to 0.6 km.",
+          "from": "08:04",
+          "to": "11:00"
         },
         {
           "theme": "FLAT",
-          "text": "Flat water all day: 2–10 km/h, no chop at the dock.",
+          "text": "Flat water all day: 3–10 km/h, no chop at the dock.",
           "from": "08:04",
           "to": "16:42"
         },
         {
           "theme": "RAIN",
-          "text": "Rain from 15:00.",
-          "from": "15:00",
+          "text": "Rain from 13:00.",
+          "from": "13:00",
           "to": "16:42"
         },
         {
+          "theme": "COLD",
+          "text": "Frosty start: -1 °C.",
+          "from": null,
+          "to": null
+        },
+        {
           "theme": "TEMP",
-          "text": "Air -2–2 °C. Lake 8 °C.",
+          "text": "Air -1–2 °C. Lake 8 °C.",
           "from": null,
           "to": null
         }
@@ -43,52 +43,52 @@
       "facts": {
         "window": "08:04–16:42",
         "mood": "poor",
-        "tmin": -2.5,
-        "tmax": 1.5,
+        "tmin": -1.1,
+        "tmax": 2.1,
         "wind": [
-          2,
+          3,
           10
         ],
-        "gust_max": 18,
-        "uv_max": 0.8,
+        "gust_max": 20,
+        "uv_max": 1.1,
         "aqi_max": 46,
-        "lake": 7.8,
-        "ok_share": 0.56,
+        "lake": 7.6,
+        "ok_share": 0.22,
         "sun_share": 0.0
       },
       "model": "claude-opus-5-5"
     },
     "2026-12-10": {
-      "headline": "Offshore Thursday, gusty from four",
-      "subline": "Best window 11:00–14:00, dry in between showers. Gusts to 47 from 16:00.",
+      "headline": "Offshore Thursday, flat at the dock",
+      "subline": "Best 12:00–16:00, dry in between showers. Gusts to 43 later.",
       "source": "model",
-      "written": "2026-12-08T16:52:44+00:00",
-      "slot": "2026-12-08-evening",
-      "sig": "[\"mixed\", [\"OFFSHORE\", \"a\", \"a\"], [\"BEST\", \"d\", \"a\"], [\"OFFSHORE\", \"m\", \"a\"], [\"RAIN\", \"m\", \"a\"]]",
+      "written": "2026-12-09T04:52:43+00:00",
+      "slot": "2026-12-09-morning",
+      "sig": "[\"mixed\", [\"OFFSHORE\", \"d\", \"a\"], [\"BEST\", \"d\", \"a\"], [\"OFFSHORE\", \"m\", \"a\"], [\"RAIN\", \"m\", \"a\"]]",
       "points": [
         {
           "theme": "OFFSHORE",
-          "text": "Strong offshore wind from 16:00, 23 km/h, gusts to 47: flat at the dock, tough pumping back.",
-          "from": "16:00",
+          "text": "Strong offshore wind 13:00–14:00 and from 16:00, 24 km/h, gusts to 43: flat at the dock, tough pumping back.",
+          "from": "13:00",
           "to": "16:42"
         },
         {
           "theme": "BEST",
-          "text": "Best window 11:00–14:00.",
-          "from": "11:00",
-          "to": "14:00"
+          "text": "Best window 12:00–16:00.",
+          "from": "12:00",
+          "to": "16:00"
         },
         {
           "theme": "OFFSHORE",
-          "text": "Light offshore breeze until 16:00, 14–22 km/h: flat at the dock.",
+          "text": "Light offshore breeze until 13:00 and 14:00–16:00, 12–22 km/h: flat at the dock.",
           "from": "08:05",
           "to": "16:00"
         },
         {
           "theme": "RAIN",
-          "text": "Changeable: showers until 11:00 and 14:00–16:00, dry in between.",
+          "text": "Changeable: showers until 12:00 and from 16:00, dry in between.",
           "from": "08:05",
-          "to": "16:00"
+          "to": "16:42"
         },
         {
           "theme": "TEMP",
@@ -100,28 +100,28 @@
       "facts": {
         "window": "08:05–16:42",
         "mood": "mixed",
-        "tmin": 5.1,
-        "tmax": 6.7,
+        "tmin": 5.4,
+        "tmax": 6.9,
         "wind": [
-          14,
-          23
+          12,
+          24
         ],
-        "gust_max": 47,
+        "gust_max": 43,
         "uv_max": 0.2,
         "aqi_max": 19,
-        "lake": 7.8,
+        "lake": 7.6,
         "ok_share": 0.44,
         "sun_share": 0.0
       },
       "model": "claude-opus-5-5"
     },
     "2026-12-11": {
-      "headline": "Dead Flat Water. Go Pumping!",
-      "subline": "Best window 10:00–12:00.",
-      "source": "placeholder",
-      "written": "2026-12-08T23:08:41+00:00",
-      "slot": null,
-      "sig": null,
+      "headline": "Flat Friday between the showers",
+      "subline": "Best window 10:00–12:00, light offshore breeze and dry in between.",
+      "source": "model",
+      "written": "2026-12-09T04:52:43+00:00",
+      "slot": "2026-12-09-morning",
+      "sig": "[\"mixed\", [\"FLAT\", \"m\", \"a\"], [\"BEST\", \"m\", \"d\"], [\"OFFSHORE\", \"m\", \"a\"], [\"RAIN\", \"m\", \"a\"]]",
       "points": [
         {
           "theme": "FLAT",
@@ -166,12 +166,13 @@
         "gust_max": 27,
         "uv_max": 0.8,
         "aqi_max": 16,
-        "lake": 7.7,
+        "lake": 7.6,
         "ok_share": 0.44,
         "sun_share": 0.0
-      }
+      },
+      "model": "claude-opus-5-5"
     }
   },
-  "updated": "2026-12-08T23:08:41+00:00",
-  "slot": "2026-12-08-evening"
+  "updated": "2026-12-09T04:52:43+00:00",
+  "slot": "2026-12-09-morning"
 }
