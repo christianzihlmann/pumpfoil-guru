@@ -2,7 +2,7 @@
   "source": "Groupe E — Seepegel-Prognose Schiffenensee",
   "source_url": "https://www.groupe-e.ch/de/ueber-groupe-e/wasserstand-seen/schiffenen",
   "kind": "forecast_band",
-  "fetched": "2026-12-10T17:08:34+00:00",
+  "fetched": "2026-12-10T17:52:22+00:00",
   "forecast": [
     {
       "date": "10.12.2026",
@@ -29,24 +29,24 @@
     "rowing_competition": false,
     "dock4_installed": false
   },
-  "warning_checked": "2026-12-10T16:52:22+00:00",
+  "warning_checked": "2026-12-10T17:52:22+00:00",
   "hydro": {
     "source": "BAFU / FOEN Hydrologie via api.existenz.ch",
     "station": "2215",
     "name": "Saane – Laupen",
     "unit": "m3/s",
-    "flow": 117.35,
-    "time": "2026-12-10T17:00:00+00:00",
+    "flow": 114.17,
+    "time": "2026-12-10T17:40:00+00:00",
     "stats": {
-      "n": 4982,
+      "n": 4983,
       "days": 110.1,
       "enough": true,
       "min": 6.75,
       "p10": 7.13,
       "p25": 7.42,
       "median": 8.84,
-      "p75": 24.92,
-      "p90": 112.74,
+      "p75": 24.97,
+      "p90": 112.85,
       "max": 156.22
     }
   },
@@ -54,26 +54,26 @@
     "source": "Open-Meteo (Modell) + MeteoSchweiz GRA (Messung)",
     "uv_index": 0.0,
     "european_aqi": 18.0,
-    "wind_model": 21.1,
-    "gust_model": 41.0,
-    "wind_dir_model": 223.0,
-    "wind_measured": 28.8,
-    "gust_measured": 41.0,
-    "wind_dir_measured": 234.0,
-    "temp_measured": 7.4,
-    "radiation_measured": 6.0,
-    "vario_grid": 15.94,
-    "vario_total": 32.59,
+    "wind_model": 23.7,
+    "gust_model": 49.7,
+    "wind_dir_model": 224.0,
+    "wind_measured": 28.4,
+    "gust_measured": 40.7,
+    "wind_dir_measured": 232.0,
+    "temp_measured": 7.0,
+    "radiation_measured": 5.0,
+    "vario_grid": 13.45,
+    "vario_total": 30.1,
     "vario_unit": "Rp/kWh",
     "vario_source": "Groupe E VARIO, dynamischer Tarif, viertelstuendlich, Vortag publiziert",
     "measured_station": "GRA Fribourg/Grangeneuve, 8.7 km",
-    "time": "2026-12-10T17:08:37+00:00"
+    "time": "2026-12-10T17:52:55+00:00"
   },
   "water": {
     "station": "2467",
     "name": "Saane – Gümmenen",
     "temperature": 7.63,
-    "height": 471.53,
+    "height": 471.51,
     "note": "Flusstemperatur unterhalb der Staumauer, nicht die Seetemperatur"
   },
   "lake": {
@@ -87,24 +87,24 @@
   "sense": {
     "station": "2179",
     "name": "Sense – Thörishaus",
-    "flow": 4.68,
-    "temperature": 5.4,
+    "flow": 5.13,
+    "temperature": 5.42,
     "note": "mündet unterhalb der Staumauer, aber oberhalb von Laupen — in q2215 enthalten, war nie im See"
   },
   "sarine": {
     "station": "2119",
     "name": "Sarine – Fribourg",
     "height": 532.68,
-    "flow": 75.29,
+    "flow": 75.43,
     "stats": {
-      "n": 4981,
+      "n": 4982,
       "days": 109.4,
       "enough": true,
       "min": 4.22,
       "p10": 4.62,
       "p25": 4.73,
       "median": 5.1,
-      "p75": 37.0,
+      "p75": 37.09,
       "p90": 58.18,
       "max": 217.43
     },
