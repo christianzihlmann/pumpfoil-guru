@@ -2,7 +2,7 @@
   "source": "Groupe E — Seepegel-Prognose Schiffenensee",
   "source_url": "https://www.groupe-e.ch/de/ueber-groupe-e/wasserstand-seen/schiffenen",
   "kind": "forecast_band",
-  "fetched": "2026-12-10T01:52:23+00:00",
+  "fetched": "2026-12-10T02:08:23+00:00",
   "forecast": [
     {
       "date": "09.12.2026",
@@ -26,7 +26,7 @@
     }
   ],
   "forecast_error": {
-    "time": "2026-12-10T01:52:23+00:00",
+    "time": "2026-12-10T02:08:23+00:00",
     "error": "503 Server Error: Service Unavailable for url: https://www.groupe-e.ch/de/ueber-groupe-e/wasserstand-seen/schiffenen"
   },
   "manual": {
@@ -40,16 +40,16 @@
     "name": "Saane – Laupen",
     "unit": "m3/s",
     "flow": 9.0,
-    "time": "2026-12-10T01:40:00+00:00",
+    "time": "2026-12-10T02:00:00+00:00",
     "stats": {
-      "n": 4951,
+      "n": 4952,
       "days": 109.5,
       "enough": true,
       "min": 6.75,
       "p10": 7.13,
       "p25": 7.42,
       "median": 8.77,
-      "p75": 23.85,
+      "p75": 23.82,
       "p90": 112.02,
       "max": 156.22
     }
@@ -61,17 +61,17 @@
     "wind_model": 11.7,
     "gust_model": 20.9,
     "wind_dir_model": 225.0,
-    "wind_measured": 16.6,
-    "gust_measured": 28.4,
-    "wind_dir_measured": 210.0,
-    "temp_measured": 5.2,
+    "wind_measured": 15.5,
+    "gust_measured": 24.1,
+    "wind_dir_measured": 208.0,
+    "temp_measured": 5.0,
     "radiation_measured": 5.0,
-    "vario_grid": -0.21,
-    "vario_total": 11.74,
+    "vario_grid": -0.64,
+    "vario_total": 11.31,
     "vario_unit": "Rp/kWh",
     "vario_source": "Groupe E VARIO, dynamischer Tarif, viertelstuendlich, Vortag publiziert",
     "measured_station": "GRA Fribourg/Grangeneuve, 8.7 km",
-    "time": "2026-12-10T01:52:47+00:00"
+    "time": "2026-12-10T02:08:26+00:00"
   },
   "water": {
     "station": "2467",
@@ -91,8 +91,8 @@
   "sense": {
     "station": "2179",
     "name": "Sense – Thörishaus",
-    "flow": 2.82,
-    "temperature": 4.02,
+    "flow": 2.83,
+    "temperature": 4.03,
     "note": "mündet unterhalb der Staumauer, aber oberhalb von Laupen — in q2215 enthalten, war nie im See"
   },
   "sarine": {
@@ -101,8 +101,8 @@
     "height": 532.27,
     "flow": 25.17,
     "stats": {
-      "n": 4950,
-      "days": 108.7,
+      "n": 4951,
+      "days": 108.8,
       "enough": true,
       "min": 4.22,
       "p10": 4.62,
