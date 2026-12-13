@@ -1,5 +1,5 @@
 {
-  "slot_done": "2026-12-13T11:08:37+00:00",
+  "slot_done": "2026-12-13T16:53:18+00:00",
   "days": {
     "2026-12-13": {
       "headline": "Offshore Sunday, flat at the dock",
@@ -47,46 +47,58 @@
       "model": "claude-opus-5-5"
     },
     "2026-12-14": {
-      "headline": "Misty Monday, then glassy water",
-      "subline": "Fog until 10:00, then flat all day with only 3–11 km/h.",
+      "headline": "Foggy morning, then flat Monday",
+      "subline": "Fog until 11:00, then best window. Light offshore 12:00–14:00, still flat.",
       "source": "model",
-      "written": "2026-12-13T11:08:37+00:00",
-      "slot": "2026-12-13-midday",
-      "sig": "[\"good\", [\"FOG\", \"m\", \"m\"], [\"FLAT\", \"m\", \"a\"]]",
+      "written": "2026-12-13T16:53:18+00:00",
+      "slot": "2026-12-13-evening",
+      "sig": "[\"mixed\", [\"FOG\", \"m\", \"d\"], [\"BEST\", \"d\", \"a\"], [\"FLAT\", \"m\", \"a\"], [\"OFFSHORE\", \"d\", \"a\"]]",
       "points": [
         {
           "theme": "FOG",
-          "text": "Fog until 10:00, visibility down to 0.4 km.",
+          "text": "Fog until 11:00, visibility down to 0.4 km.",
           "from": "08:08",
-          "to": "10:00"
+          "to": "11:00"
+        },
+        {
+          "theme": "BEST",
+          "text": "Best window from 11:00.",
+          "from": "11:00",
+          "to": "16:43"
         },
         {
           "theme": "FLAT",
-          "text": "Flat water all day: 3–11 km/h, no chop at the dock.",
+          "text": "Flat water until 12:00 and from 14:00: 7–10 km/h, no chop at the dock.",
           "from": "08:08",
           "to": "16:43"
         },
         {
+          "theme": "OFFSHORE",
+          "text": "Light offshore breeze 12:00–14:00, 12 km/h: flat at the dock.",
+          "from": "12:00",
+          "to": "14:00"
+        },
+        {
           "theme": "TEMP",
-          "text": "Air 3–8 °C. Lake 7 °C.",
+          "text": "Air 4–8 °C. Lake 7 °C.",
           "from": null,
           "to": null
         }
       ],
       "facts": {
         "window": "08:08–16:43",
-        "mood": "good",
-        "tmin": 3.1,
+        "mood": "mixed",
+        "tmin": 3.5,
         "tmax": 7.7,
         "wind": [
-          3,
-          11
+          7,
+          12
         ],
-        "gust_max": 21,
-        "uv_max": 1.6,
-        "aqi_max": 19,
+        "gust_max": 23,
+        "uv_max": 1.4,
+        "aqi_max": 23,
         "lake": 7.3,
-        "ok_share": 0.78,
+        "ok_share": 0.67,
         "sun_share": 0.0
       },
       "model": "claude-opus-5-5"
@@ -137,6 +149,6 @@
       "model": "claude-opus-5-5"
     }
   },
-  "updated": "2026-12-13T11:08:37+00:00",
-  "slot": "2026-12-13-midday"
+  "updated": "2026-12-13T16:53:18+00:00",
+  "slot": "2026-12-13-evening"
 }
