@@ -138,5 +138,9 @@
     }
   },
   "updated": "2026-12-14T16:53:21+00:00",
-  "slot": "2026-12-14-evening"
+  "slot": "2026-12-14-evening",
+  "fetch_error": {
+    "time": "2026-12-14T22:08:41+00:00",
+    "error": "Prognose nicht geholt: 429 Client Error: Too Many Requests for url: https://api.open-meteo.com/v1/forecast?latitude=46.8261&longitude=7.1256&hourly=temperature_2m,weather_code,visibility,precipitation,wind_speed_10m,wind_direction_10m,wind_gusts_10m,uv_index&daily=sunrise,sunset&timezone=Europe/Zuri"
+  }
 }
