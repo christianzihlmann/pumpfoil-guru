@@ -1,51 +1,6 @@
 {
   "slot_done": "2026-12-14T16:53:21+00:00",
   "days": {
-    "2026-12-14": {
-      "headline": "Flat Monday, glassy from three",
-      "subline": "Light offshore at 14 km/h until 15:00, then 8–11 km/h, no chop.",
-      "source": "model",
-      "written": "2026-12-14T11:08:35+00:00",
-      "slot": "2026-12-14-midday",
-      "sig": "[\"good\", [\"FLAT\", \"a\", \"a\"], [\"OFFSHORE\", \"d\", \"a\"]]",
-      "points": [
-        {
-          "theme": "FLAT",
-          "text": "Flat water from 15:00: 8–11 km/h, no chop at the dock.",
-          "from": "15:00",
-          "to": "16:43"
-        },
-        {
-          "theme": "OFFSHORE",
-          "text": "Light offshore breeze until 15:00, 14 km/h: flat at the dock.",
-          "from": "12:08",
-          "to": "15:00"
-        },
-        {
-          "theme": "TEMP",
-          "text": "Air 6–7 °C. Lake 7 °C.",
-          "from": null,
-          "to": null
-        }
-      ],
-      "facts": {
-        "window": "12:08–16:43",
-        "mood": "good",
-        "tmin": 6.5,
-        "tmax": 7.3,
-        "wind": [
-          8,
-          14
-        ],
-        "gust_max": 28,
-        "uv_max": 1.5,
-        "aqi_max": 22,
-        "lake": 7.2,
-        "ok_share": 1.0,
-        "sun_share": 0.0
-      },
-      "model": "claude-opus-5-5"
-    },
     "2026-12-15": {
       "headline": "Dead flat Tuesday, pump away",
       "subline": "Wind under 5 km/h all day. Air 3–9 °C, lake 7 °C.",
@@ -135,8 +90,64 @@
         "sun_share": 0.67
       },
       "model": "claude-opus-5-5"
+    },
+    "2026-12-17": {
+      "headline": "Ready for a session in the fog?",
+      "subline": "Best window until 11:00.",
+      "source": "placeholder",
+      "written": "2026-12-14T23:08:37+00:00",
+      "slot": null,
+      "sig": null,
+      "points": [
+        {
+          "theme": "FOG",
+          "text": "Fog from 11:00, visibility down to 0.3 km.",
+          "from": "11:00",
+          "to": "16:43"
+        },
+        {
+          "theme": "BEST",
+          "text": "Best window until 11:00.",
+          "from": "08:11",
+          "to": "11:00"
+        },
+        {
+          "theme": "FLAT",
+          "text": "Flat water all day: 0–6 km/h, no chop at the dock.",
+          "from": "08:11",
+          "to": "16:43"
+        },
+        {
+          "theme": "COLD",
+          "text": "Frosty start: 2 °C.",
+          "from": null,
+          "to": null
+        },
+        {
+          "theme": "TEMP",
+          "text": "Air 2–9 °C. Lake 7 °C.",
+          "from": null,
+          "to": null
+        }
+      ],
+      "facts": {
+        "window": "08:11–16:43",
+        "mood": "mixed",
+        "tmin": 1.7,
+        "tmax": 8.9,
+        "wind": [
+          0,
+          6
+        ],
+        "gust_max": 11,
+        "uv_max": 1.1,
+        "aqi_max": 0,
+        "lake": 7.3,
+        "ok_share": 0.33,
+        "sun_share": 0.44
+      }
     }
   },
-  "updated": "2026-12-14T22:52:53+00:00",
+  "updated": "2026-12-14T23:08:37+00:00",
   "slot": "2026-12-14-evening"
 }
