@@ -1,5 +1,5 @@
 {
-  "slot_done": "2026-12-14T11:08:35+00:00",
+  "slot_done": "2026-12-14T16:53:21+00:00",
   "days": {
     "2026-12-14": {
       "headline": "Flat Monday, glassy from three",
@@ -47,19 +47,13 @@
       "model": "claude-opus-5-5"
     },
     "2026-12-15": {
-      "headline": "Midday fog, dead flat Tuesday",
-      "subline": "Fog 11:00–12:00, visibility down to 0.5 km. Wind under 5 km/h all day.",
+      "headline": "Dead flat Tuesday, pump away",
+      "subline": "Wind under 5 km/h all day. Air 3–9 °C, lake 7 °C.",
       "source": "model",
-      "written": "2026-12-14T11:08:35+00:00",
-      "slot": "2026-12-14-midday",
-      "sig": "[\"good\", [\"FOG\", \"d\", \"d\"], [\"FLAT\", \"m\", \"a\"], [\"COLD\", \"\", \"\"]]",
+      "written": "2026-12-14T16:53:21+00:00",
+      "slot": "2026-12-14-evening",
+      "sig": "[\"good\", [\"FLAT\", \"m\", \"a\"]]",
       "points": [
-        {
-          "theme": "FOG",
-          "text": "Fog 11:00–12:00, visibility down to 0.5 km.",
-          "from": "11:00",
-          "to": "12:00"
-        },
         {
           "theme": "FLAT",
           "text": "Dead flat all day: wind under 5 km/h.",
@@ -67,14 +61,8 @@
           "to": "16:43"
         },
         {
-          "theme": "COLD",
-          "text": "Frosty start: 2 °C.",
-          "from": null,
-          "to": null
-        },
-        {
           "theme": "TEMP",
-          "text": "Air 2–8 °C. Lake 7 °C.",
+          "text": "Air 3–9 °C. Lake 7 °C.",
           "from": null,
           "to": null
         }
@@ -82,40 +70,34 @@
       "facts": {
         "window": "08:09–16:43",
         "mood": "good",
-        "tmin": 1.8,
-        "tmax": 8.1,
+        "tmin": 3.0,
+        "tmax": 8.8,
         "wind": [
           1,
-          3
+          4
         ],
         "gust_max": 8,
         "uv_max": 1.6,
-        "aqi_max": 35,
-        "lake": 7.2,
-        "ok_share": 0.89,
+        "aqi_max": 0,
+        "lake": 7.3,
+        "ok_share": 1.0,
         "sun_share": 1.0
       },
       "model": "claude-opus-5-5"
     },
     "2026-12-16": {
-      "headline": "Patchy fog, then pump away",
-      "subline": "Best window from 11:00, dead flat all day after a frosty 0 °C start.",
+      "headline": "Patchy fog, then glassy Wednesday",
+      "subline": "Fog possible until 10:00, frosty 0 °C start, flat all day.",
       "source": "model",
-      "written": "2026-12-14T11:08:35+00:00",
-      "slot": "2026-12-14-midday",
-      "sig": "[\"mixed\", [\"FOG\", \"m\", \"d\"], [\"BEST\", \"d\", \"a\"], [\"FLAT\", \"m\", \"a\"], [\"COLD\", \"\", \"\"]]",
+      "written": "2026-12-14T16:53:21+00:00",
+      "slot": "2026-12-14-evening",
+      "sig": "[\"good\", [\"FOG\", \"m\", \"m\"], [\"FLAT\", \"m\", \"a\"], [\"COLD\", \"\", \"\"]]",
       "points": [
         {
           "theme": "FOG",
-          "text": "Patchy fog possible until 11:00.",
+          "text": "Patchy fog possible until 10:00.",
           "from": "08:10",
-          "to": "11:00"
-        },
-        {
-          "theme": "BEST",
-          "text": "Best window from 11:00.",
-          "from": "11:00",
-          "to": "16:43"
+          "to": "10:00"
         },
         {
           "theme": "FLAT",
@@ -138,23 +120,23 @@
       ],
       "facts": {
         "window": "08:10–16:43",
-        "mood": "mixed",
-        "tmin": 0.5,
+        "mood": "good",
+        "tmin": 0.2,
         "tmax": 9.1,
         "wind": [
           2,
           3
         ],
-        "gust_max": 9,
-        "uv_max": 1.3,
-        "aqi_max": 29,
-        "lake": 7.2,
-        "ok_share": 0.67,
-        "sun_share": 0.56
+        "gust_max": 7,
+        "uv_max": 1.6,
+        "aqi_max": 0,
+        "lake": 7.3,
+        "ok_share": 0.78,
+        "sun_share": 0.67
       },
       "model": "claude-opus-5-5"
     }
   },
-  "updated": "2026-12-14T11:08:35+00:00",
-  "slot": "2026-12-14-midday"
+  "updated": "2026-12-14T16:53:21+00:00",
+  "slot": "2026-12-14-evening"
 }
