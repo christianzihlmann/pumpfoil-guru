@@ -2,27 +2,27 @@
   "source": "Groupe E — Seepegel-Prognose Schiffenensee",
   "source_url": "https://www.groupe-e.ch/de/ueber-groupe-e/wasserstand-seen/schiffenen",
   "kind": "forecast_band",
-  "fetched": "2026-12-16T00:52:18+00:00",
+  "fetched": "2026-12-16T01:08:33+00:00",
   "forecast": [
     {
       "date": "16.12.2026",
-      "min": 530.12,
-      "max": 530.78
+      "min": 530.11,
+      "max": 530.77
     },
     {
       "date": "17.12.2026",
-      "min": 530.79,
-      "max": 531.09
+      "min": 530.78,
+      "max": 531.08
     },
     {
       "date": "18.12.2026",
-      "min": 531.11,
-      "max": 531.51
+      "min": 531.1,
+      "max": 531.5
     },
     {
       "date": "19.12.2026",
-      "min": 531.41,
-      "max": 531.49
+      "min": 531.4,
+      "max": 531.48
     }
   ],
   "manual": {
@@ -50,6 +50,32 @@
       "max": 156.22
     }
   },
+  "sarine": {
+    "station": "2119",
+    "name": "Sarine – Fribourg",
+    "height": 531.95,
+    "flow": 5.07,
+    "stats": {
+      "n": 5220,
+      "days": 114.7,
+      "enough": true,
+      "min": 4.22,
+      "p10": 4.62,
+      "p25": 4.76,
+      "median": 5.13,
+      "p75": 37.81,
+      "p90": 65.6,
+      "max": 217.43
+    },
+    "note": "oberhalb des Sees; Pegel in m ü. M., noch nicht kalibriert"
+  },
+  "water": {
+    "station": "2467",
+    "name": "Saane – Gümmenen",
+    "temperature": 5.71,
+    "height": 470.42,
+    "note": "Flusstemperatur unterhalb der Staumauer, nicht die Seetemperatur"
+  },
   "air": {
     "source": "Open-Meteo (Modell) + MeteoSchweiz GRA (Messung)",
     "uv_index": 0.0,
@@ -69,12 +95,12 @@
     "measured_station": "GRA Fribourg/Grangeneuve, 8.7 km",
     "time": "2026-12-16T00:52:46+00:00"
   },
-  "water": {
-    "station": "2467",
-    "name": "Saane – Gümmenen",
-    "temperature": 5.71,
-    "height": 470.42,
-    "note": "Flusstemperatur unterhalb der Staumauer, nicht die Seetemperatur"
+  "sense": {
+    "station": "2179",
+    "name": "Sense – Thörishaus",
+    "flow": 5.44,
+    "temperature": 4.2,
+    "note": "mündet unterhalb der Staumauer, aber oberhalb von Laupen — in q2215 enthalten, war nie im See"
   },
   "lake": {
     "source": "schiffenen.guru (appery.ch) — eigener Sensor am See",
@@ -84,31 +110,9 @@
     "battery_v": 3.666,
     "note": "Oberflaechentemperatur des Sees, mit Erlaubnis von appery.ch"
   },
-  "sense": {
-    "station": "2179",
-    "name": "Sense – Thörishaus",
-    "flow": 5.44,
-    "temperature": 4.2,
-    "note": "mündet unterhalb der Staumauer, aber oberhalb von Laupen — in q2215 enthalten, war nie im See"
-  },
-  "sarine": {
-    "station": "2119",
-    "name": "Sarine – Fribourg",
-    "height": 531.95,
-    "flow": 5.07,
-    "stats": {
-      "n": 5220,
-      "days": 114.7,
-      "enough": true,
-      "min": 4.22,
-      "p10": 4.62,
-      "p25": 4.76,
-      "median": 5.13,
-      "p75": 37.81,
-      "p90": 65.6,
-      "max": 217.43
-    },
-    "note": "oberhalb des Sees; Pegel in m ü. M., noch nicht kalibriert"
+  "hydro_error": {
+    "time": "2026-12-16T01:08:55+00:00",
+    "error": "403 Client Error: Forbidden for url: https://api.existenz.ch/apiv1/hydro/latest?locations=2119,2215,2467,2179&parameters=height,flow,temperature&app=pumpfoil.guru&version=1.0"
   },
   "rowing": {
     "source": "https://aviron-vevey.ch/calendrier-competition/",
@@ -156,5 +160,9 @@
   "actual_daily": {
     "14.12.2026": 529.72,
     "15.12.2026": 529.99
+  },
+  "rain_error": {
+    "time": "2026-12-16T01:09:00+00:00",
+    "error": "Expecting value: line 1 column 1 (char 0)"
   }
 }
