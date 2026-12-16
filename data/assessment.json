@@ -1,5 +1,5 @@
 {
-  "slot_done": "2026-12-16T11:08:33+00:00",
+  "slot_done": "2026-12-16T16:52:55+00:00",
   "days": {
     "2026-12-16": {
       "headline": "Fog till one, then glass",
@@ -149,6 +149,6 @@
       "model": "claude-opus-5-5"
     }
   },
-  "updated": "2026-12-16T11:08:33+00:00",
-  "slot": "2026-12-16-midday"
+  "updated": "2026-12-16T16:52:55+00:00",
+  "slot": "2026-12-16-evening"
 }
