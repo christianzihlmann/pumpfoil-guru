@@ -1,59 +1,53 @@
 {
-  "slot_done": "2026-12-17T04:52:35+00:00",
+  "slot_done": "2026-12-17T11:08:44+00:00",
   "days": {
     "2026-12-17": {
-      "headline": "Patchy fog, then flat Thursday",
-      "subline": "Fog possible until 11:00, best from 11:00. Frosty start at -1 °C.",
+      "headline": "Fog in for the rest of the day",
+      "subline": "Visibility down to 0.4 km. Dead flat, wind under 5 km/h. Air 2–4 °C.",
       "source": "model",
-      "written": "2026-12-17T04:52:35+00:00",
-      "slot": "2026-12-17-morning",
-      "sig": "[\"mixed\", [\"FOG\", \"m\", \"d\"], [\"BEST\", \"d\", \"a\"], [\"FLAT\", \"m\", \"a\"], [\"COLD\", \"\", \"\"]]",
+      "written": "2026-12-17T11:08:44+00:00",
+      "slot": "2026-12-17-midday",
+      "sig": "[\"poor\", [\"FOG\", \"d\", \"a\"], [\"FLAT\", \"d\", \"a\"], [\"COLD\", \"\", \"\"]]",
       "points": [
         {
           "theme": "FOG",
-          "text": "Patchy fog possible until 11:00.",
-          "from": "08:11",
-          "to": "11:00"
-        },
-        {
-          "theme": "BEST",
-          "text": "Best window from 11:00.",
-          "from": "11:00",
+          "text": "Fog for the rest of the day, visibility down to 0.4 km.",
+          "from": "12:08",
           "to": "16:43"
         },
         {
           "theme": "FLAT",
-          "text": "Dead flat all day: wind under 5 km/h.",
-          "from": "08:11",
+          "text": "Dead flat for the rest of the day: wind under 5 km/h.",
+          "from": "12:08",
           "to": "16:43"
         },
         {
           "theme": "COLD",
-          "text": "Frosty start: -1 °C.",
+          "text": "Frosty start: 2 °C.",
           "from": null,
           "to": null
         },
         {
           "theme": "TEMP",
-          "text": "Air -1–5 °C. Lake 7 °C.",
+          "text": "Air 2–4 °C. Lake 7 °C.",
           "from": null,
           "to": null
         }
       ],
       "facts": {
-        "window": "08:11–16:43",
-        "mood": "mixed",
-        "tmin": -1.2,
-        "tmax": 5.0,
+        "window": "12:08–16:43",
+        "mood": "poor",
+        "tmin": 1.9,
+        "tmax": 3.8,
         "wind": [
-          0,
-          3
+          1,
+          2
         ],
         "gust_max": 5,
-        "uv_max": 1.4,
+        "uv_max": 1.6,
         "aqi_max": 28,
-        "lake": 7.0,
-        "ok_share": 0.67,
+        "lake": 6.9,
+        "ok_share": 0.0,
         "sun_share": 0.0
       },
       "model": "claude-opus-5-5"
@@ -116,12 +110,12 @@
       "model": "claude-opus-5-5"
     },
     "2026-12-19": {
-      "headline": "Rainy Saturday on flat water",
-      "subline": "Rain most of the day, 2–8 km/h. Air 4–7 °C, lake 7 °C.",
+      "headline": "Wet Saturday, mostly flat",
+      "subline": "Rain most of the day. Bise chop 13:00–14:00, flat before and after.",
       "source": "model",
-      "written": "2026-12-17T04:52:35+00:00",
-      "slot": "2026-12-17-morning",
-      "sig": "[\"poor\", [\"RAIN\", \"m\", \"a\"], [\"FLAT\", \"m\", \"a\"]]",
+      "written": "2026-12-17T11:08:44+00:00",
+      "slot": "2026-12-17-midday",
+      "sig": "[\"poor\", [\"RAIN\", \"m\", \"a\"], [\"CHOP\", \"d\", \"a\"], [\"FLAT\", \"m\", \"a\"]]",
       "points": [
         {
           "theme": "RAIN",
@@ -130,14 +124,20 @@
           "to": "16:44"
         },
         {
+          "theme": "CHOP",
+          "text": "Bise (onshore) 13:00–14:00, 5 km/h: a bit of chop. Too much for clean pumping, too little for winging.",
+          "from": "13:00",
+          "to": "14:00"
+        },
+        {
           "theme": "FLAT",
-          "text": "Flat water all day: 2–8 km/h, no chop at the dock.",
+          "text": "Flat water until 13:00 and from 14:00: 2–8 km/h, no chop at the dock.",
           "from": "08:12",
           "to": "16:44"
         },
         {
           "theme": "TEMP",
-          "text": "Air 4–7 °C. Lake 7 °C.",
+          "text": "Air 2–7 °C. Lake 7 °C.",
           "from": null,
           "to": null
         }
@@ -145,22 +145,22 @@
       "facts": {
         "window": "08:12–16:44",
         "mood": "poor",
-        "tmin": 3.7,
-        "tmax": 6.9,
+        "tmin": 2.1,
+        "tmax": 6.6,
         "wind": [
           2,
           8
         ],
-        "gust_max": 16,
+        "gust_max": 15,
         "uv_max": 1.1,
         "aqi_max": 29,
-        "lake": 7.0,
+        "lake": 6.9,
         "ok_share": 0.22,
         "sun_share": 0.0
       },
       "model": "claude-opus-5-5"
     }
   },
-  "updated": "2026-12-17T04:52:35+00:00",
-  "slot": "2026-12-17-morning"
+  "updated": "2026-12-17T11:08:44+00:00",
+  "slot": "2026-12-17-midday"
 }
