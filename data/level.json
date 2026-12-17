@@ -2,26 +2,26 @@
   "source": "Groupe E — Seepegel-Prognose Schiffenensee",
   "source_url": "https://www.groupe-e.ch/de/ueber-groupe-e/wasserstand-seen/schiffenen",
   "kind": "forecast_band",
-  "fetched": "2026-12-17T17:52:24+00:00",
+  "fetched": "2026-12-17T18:08:22+00:00",
   "forecast": [
     {
       "date": "17.12.2026",
       "min": 530.59,
-      "max": 531.4
+      "max": 531.36
     },
     {
       "date": "18.12.2026",
-      "min": 531.4,
-      "max": 531.77
+      "min": 531.37,
+      "max": 531.73
     },
     {
       "date": "19.12.2026",
-      "min": 531.31,
-      "max": 531.8
+      "min": 531.27,
+      "max": 531.76
     },
     {
       "date": "20.12.2026",
-      "min": 531.19,
+      "min": 531.16,
       "max": 531.89
     }
   ],
@@ -53,21 +53,21 @@
   "air": {
     "source": "Open-Meteo (Modell) + MeteoSchweiz GRA (Messung)",
     "uv_index": 0.0,
-    "european_aqi": 42.0,
-    "wind_model": 2.8,
+    "european_aqi": 41.0,
+    "wind_model": 3.1,
     "gust_model": 5.8,
-    "wind_dir_model": 220.0,
-    "wind_measured": 1.1,
-    "gust_measured": 2.9,
-    "wind_dir_measured": 67.0,
-    "temp_measured": 1.6,
-    "radiation_measured": 6.0,
-    "vario_grid": 15.64,
-    "vario_total": 32.29,
+    "wind_dir_model": 225.0,
+    "wind_measured": 1.8,
+    "gust_measured": 3.6,
+    "wind_dir_measured": 133.0,
+    "temp_measured": 1.9,
+    "radiation_measured": 5.0,
+    "vario_grid": 15.18,
+    "vario_total": 31.83,
     "vario_unit": "Rp/kWh",
     "vario_source": "Groupe E VARIO, dynamischer Tarif, viertelstuendlich, Vortag publiziert",
     "measured_station": "GRA Fribourg/Grangeneuve, 8.7 km",
-    "time": "2026-12-17T17:52:46+00:00"
+    "time": "2026-12-17T18:08:25+00:00"
   },
   "water": {
     "station": "2467",
