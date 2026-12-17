@@ -1,14 +1,26 @@
 {
-  "slot_done": "2026-12-16T16:52:55+00:00",
+  "slot_done": "2026-12-17T04:52:35+00:00",
   "days": {
     "2026-12-17": {
-      "headline": "Frosty start, flat all day",
-      "subline": "Wind under 5 km/h all day. Air 1–8 °C, lake 7 °C.",
+      "headline": "Patchy fog, then flat Thursday",
+      "subline": "Fog possible until 11:00, best from 11:00. Frosty start at -1 °C.",
       "source": "model",
-      "written": "2026-12-15T11:08:34+00:00",
-      "slot": "2026-12-15-midday",
-      "sig": "[\"good\", [\"FLAT\", \"m\", \"a\"], [\"COLD\", \"\", \"\"]]",
+      "written": "2026-12-17T04:52:35+00:00",
+      "slot": "2026-12-17-morning",
+      "sig": "[\"mixed\", [\"FOG\", \"m\", \"d\"], [\"BEST\", \"d\", \"a\"], [\"FLAT\", \"m\", \"a\"], [\"COLD\", \"\", \"\"]]",
       "points": [
+        {
+          "theme": "FOG",
+          "text": "Patchy fog possible until 11:00.",
+          "from": "08:11",
+          "to": "11:00"
+        },
+        {
+          "theme": "BEST",
+          "text": "Best window from 11:00.",
+          "from": "11:00",
+          "to": "16:43"
+        },
         {
           "theme": "FLAT",
           "text": "Dead flat all day: wind under 5 km/h.",
@@ -17,31 +29,31 @@
         },
         {
           "theme": "COLD",
-          "text": "Frosty start: 1 °C.",
+          "text": "Frosty start: -1 °C.",
           "from": null,
           "to": null
         },
         {
           "theme": "TEMP",
-          "text": "Air 1–8 °C. Lake 7 °C.",
+          "text": "Air -1–5 °C. Lake 7 °C.",
           "from": null,
           "to": null
         }
       ],
       "facts": {
         "window": "08:11–16:43",
-        "mood": "good",
-        "tmin": 0.9,
-        "tmax": 7.5,
+        "mood": "mixed",
+        "tmin": -1.2,
+        "tmax": 5.0,
         "wind": [
-          1,
-          4
+          0,
+          3
         ],
-        "gust_max": 11,
-        "uv_max": 1.2,
-        "aqi_max": 0,
-        "lake": 7.1,
-        "ok_share": 1.0,
+        "gust_max": 5,
+        "uv_max": 1.4,
+        "aqi_max": 28,
+        "lake": 7.0,
+        "ok_share": 0.67,
         "sun_share": 0.0
       },
       "model": "claude-opus-5-5"
@@ -104,28 +116,28 @@
       "model": "claude-opus-5-5"
     },
     "2026-12-19": {
-      "headline": "Rain on and off.",
-      "subline": "Flat water all day: 2–6 km/h, no chop at the dock.",
-      "source": "placeholder",
-      "written": "2026-12-16T23:08:40+00:00",
-      "slot": null,
-      "sig": null,
+      "headline": "Rainy Saturday on flat water",
+      "subline": "Rain most of the day, 2–8 km/h. Air 4–7 °C, lake 7 °C.",
+      "source": "model",
+      "written": "2026-12-17T04:52:35+00:00",
+      "slot": "2026-12-17-morning",
+      "sig": "[\"poor\", [\"RAIN\", \"m\", \"a\"], [\"FLAT\", \"m\", \"a\"]]",
       "points": [
         {
           "theme": "RAIN",
           "text": "Rain most of the day.",
-          "from": "08:12",
+          "from": "10:00",
           "to": "16:44"
         },
         {
           "theme": "FLAT",
-          "text": "Flat water all day: 2–6 km/h, no chop at the dock.",
+          "text": "Flat water all day: 2–8 km/h, no chop at the dock.",
           "from": "08:12",
           "to": "16:44"
         },
         {
           "theme": "TEMP",
-          "text": "Air 4–8 °C. Lake 7 °C.",
+          "text": "Air 4–7 °C. Lake 7 °C.",
           "from": null,
           "to": null
         }
@@ -133,21 +145,22 @@
       "facts": {
         "window": "08:12–16:44",
         "mood": "poor",
-        "tmin": 4.2,
-        "tmax": 7.6,
+        "tmin": 3.7,
+        "tmax": 6.9,
         "wind": [
           2,
-          6
+          8
         ],
-        "gust_max": 17,
-        "uv_max": 1.3,
+        "gust_max": 16,
+        "uv_max": 1.1,
         "aqi_max": 29,
-        "lake": 7.1,
-        "ok_share": 0.0,
+        "lake": 7.0,
+        "ok_share": 0.22,
         "sun_share": 0.0
-      }
+      },
+      "model": "claude-opus-5-5"
     }
   },
-  "updated": "2026-12-16T23:08:40+00:00",
-  "slot": "2026-12-16-evening"
+  "updated": "2026-12-17T04:52:35+00:00",
+  "slot": "2026-12-17-morning"
 }
