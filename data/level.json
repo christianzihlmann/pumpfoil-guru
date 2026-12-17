@@ -2,7 +2,7 @@
   "source": "Groupe E — Seepegel-Prognose Schiffenensee",
   "source_url": "https://www.groupe-e.ch/de/ueber-groupe-e/wasserstand-seen/schiffenen",
   "kind": "forecast_band",
-  "fetched": "2026-12-17T09:48:27+00:00",
+  "fetched": "2026-12-17T09:52:28+00:00",
   "forecast": [
     {
       "date": "17.12.2026",
@@ -56,7 +56,7 @@
     "european_aqi": 24.0,
     "wind_model": 1.8,
     "gust_model": 4.0,
-    "wind_dir_model": 53.0,
+    "wind_dir_model": 360.0,
     "wind_measured": 2.5,
     "gust_measured": 5.4,
     "wind_dir_measured": 48.0,
@@ -67,7 +67,7 @@
     "vario_unit": "Rp/kWh",
     "vario_source": "Groupe E VARIO, dynamischer Tarif, viertelstuendlich, Vortag publiziert",
     "measured_station": "GRA Fribourg/Grangeneuve, 8.7 km",
-    "time": "2026-12-17T09:48:39+00:00"
+    "time": "2026-12-17T09:52:31+00:00"
   },
   "water": {
     "station": "2467",
