@@ -2,26 +2,26 @@
   "source": "Groupe E — Seepegel-Prognose Schiffenensee",
   "source_url": "https://www.groupe-e.ch/de/ueber-groupe-e/wasserstand-seen/schiffenen",
   "kind": "forecast_band",
-  "fetched": "2026-12-17T23:52:47+00:00",
+  "fetched": "2026-12-18T00:08:25+00:00",
   "forecast": [
     {
       "date": "18.12.2026",
-      "min": 531.3,
+      "min": 531.29,
       "max": 531.66
     },
     {
       "date": "19.12.2026",
-      "min": 531.2,
+      "min": 531.19,
       "max": 531.69
     },
     {
       "date": "20.12.2026",
-      "min": 531.14,
+      "min": 531.13,
       "max": 531.88
     },
     {
       "date": "21.12.2026",
-      "min": 531.14,
+      "min": 531.13,
       "max": 531.88
     }
   ],
@@ -50,6 +50,47 @@
       "max": 156.22
     }
   },
+  "air": {
+    "source": "Open-Meteo (Modell) + MeteoSchweiz GRA (Messung)",
+    "uv_index": 0.0,
+    "european_aqi": 25.0,
+    "wind_model": 0.5,
+    "gust_model": 3.6,
+    "wind_dir_model": 315.0,
+    "wind_measured": 4.0,
+    "gust_measured": 6.5,
+    "wind_dir_measured": 215.0,
+    "temp_measured": 1.7,
+    "radiation_measured": 5.0,
+    "vario_grid": 9.93,
+    "vario_total": 21.88,
+    "vario_unit": "Rp/kWh",
+    "vario_source": "Groupe E VARIO, dynamischer Tarif, viertelstuendlich, Vortag publiziert",
+    "measured_station": "GRA Fribourg/Grangeneuve, 8.7 km",
+    "time": "2026-12-18T00:08:28+00:00"
+  },
+  "water": {
+    "station": "2467",
+    "name": "Saane – Gümmenen",
+    "temperature": 6.08,
+    "height": 470.43,
+    "note": "Flusstemperatur unterhalb der Staumauer, nicht die Seetemperatur"
+  },
+  "lake": {
+    "source": "schiffenen.guru (appery.ch) — eigener Sensor am See",
+    "source_url": "https://www.schiffenen.guru",
+    "temperature": 6.9,
+    "time": "2026-12-17T20:41:46.411Z",
+    "battery_v": 3.666,
+    "note": "Oberflaechentemperatur des Sees, mit Erlaubnis von appery.ch"
+  },
+  "sense": {
+    "station": "2179",
+    "name": "Sense – Thörishaus",
+    "flow": 4.78,
+    "temperature": 3.92,
+    "note": "mündet unterhalb der Staumauer, aber oberhalb von Laupen — in q2215 enthalten, war nie im See"
+  },
   "sarine": {
     "station": "2119",
     "name": "Sarine – Fribourg",
@@ -68,51 +109,6 @@
       "max": 217.43
     },
     "note": "oberhalb des Sees; Pegel in m ü. M., noch nicht kalibriert"
-  },
-  "water": {
-    "station": "2467",
-    "name": "Saane – Gümmenen",
-    "temperature": 6.08,
-    "height": 470.43,
-    "note": "Flusstemperatur unterhalb der Staumauer, nicht die Seetemperatur"
-  },
-  "air": {
-    "source": "Open-Meteo (Modell) + MeteoSchweiz GRA (Messung)",
-    "uv_index": 0.0,
-    "european_aqi": 31.0,
-    "wind_model": 1.9,
-    "gust_model": 4.0,
-    "wind_dir_model": 68.0,
-    "wind_measured": 1.4,
-    "gust_measured": 2.5,
-    "wind_dir_measured": 100.0,
-    "temp_measured": 1.2,
-    "radiation_measured": 5.0,
-    "vario_grid": 8.68,
-    "vario_total": 20.63,
-    "vario_unit": "Rp/kWh",
-    "vario_source": "Groupe E VARIO, dynamischer Tarif, viertelstuendlich, Vortag publiziert",
-    "measured_station": "GRA Fribourg/Grangeneuve, 8.7 km",
-    "time": "2026-12-17T23:08:29+00:00"
-  },
-  "sense": {
-    "station": "2179",
-    "name": "Sense – Thörishaus",
-    "flow": 4.78,
-    "temperature": 3.92,
-    "note": "mündet unterhalb der Staumauer, aber oberhalb von Laupen — in q2215 enthalten, war nie im See"
-  },
-  "lake": {
-    "source": "schiffenen.guru (appery.ch) — eigener Sensor am See",
-    "source_url": "https://www.schiffenen.guru",
-    "temperature": 6.9,
-    "time": "2026-12-17T20:41:46.411Z",
-    "battery_v": 3.666,
-    "note": "Oberflaechentemperatur des Sees, mit Erlaubnis von appery.ch"
-  },
-  "hydro_error": {
-    "time": "2026-12-17T23:53:27+00:00",
-    "error": "403 Client Error: Forbidden for url: https://api.existenz.ch/apiv1/hydro/latest?locations=2119,2215,2467,2179&parameters=height,flow,temperature&app=pumpfoil.guru&version=1.0"
   },
   "rowing": {
     "source": "https://aviron-vevey.ch/calendrier-competition/",
@@ -160,9 +156,5 @@
   "actual_daily": {
     "16.12.2026": 530.33,
     "17.12.2026": 530.83
-  },
-  "rain_error": {
-    "time": "2026-12-17T23:53:28+00:00",
-    "error": "Expecting value: line 1 column 1 (char 0)"
   }
 }
