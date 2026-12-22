@@ -1,5 +1,5 @@
 {
-  "slot_done": "2026-12-21T16:53:05+00:00",
+  "slot_done": "2026-12-22T04:52:33+00:00",
   "days": {
     "2026-12-22": {
       "headline": "Frosty and glassy all day",
@@ -86,28 +86,22 @@
       "model": "claude-opus-5-5"
     },
     "2026-12-24": {
-      "headline": "Dead Flat Water. Go Pumping!",
-      "subline": "Light offshore breeze until 10:00, 14–17 km/h: flat at the dock.",
-      "source": "placeholder",
-      "written": "2026-12-21T23:09:20+00:00",
-      "slot": null,
-      "sig": null,
+      "headline": "Offshore Christmas Eve, flat at home",
+      "subline": "Light offshore breeze all day, 14–16 km/h. Air 7–9 °C, lake 7 °C.",
+      "source": "model",
+      "written": "2026-12-22T04:52:33+00:00",
+      "slot": "2026-12-22-morning",
+      "sig": "[\"good\", [\"OFFSHORE\", \"m\", \"a\"]]",
       "points": [
         {
-          "theme": "FLAT",
-          "text": "Flat water from 10:00: 6–11 km/h, no chop at the dock.",
-          "from": "10:00",
+          "theme": "OFFSHORE",
+          "text": "Light offshore breeze all day, 14–16 km/h: flat at the dock.",
+          "from": "08:14",
           "to": "16:47"
         },
         {
-          "theme": "OFFSHORE",
-          "text": "Light offshore breeze until 10:00, 14–17 km/h: flat at the dock.",
-          "from": "08:14",
-          "to": "10:00"
-        },
-        {
           "theme": "TEMP",
-          "text": "Air 6–9 °C. Lake 7 °C.",
+          "text": "Air 7–9 °C. Lake 7 °C.",
           "from": null,
           "to": null
         }
@@ -115,11 +109,11 @@
       "facts": {
         "window": "08:14–16:47",
         "mood": "good",
-        "tmin": 6.5,
-        "tmax": 9.1,
+        "tmin": 7.0,
+        "tmax": 8.6,
         "wind": [
-          6,
-          17
+          14,
+          16
         ],
         "gust_max": 33,
         "uv_max": 1.6,
@@ -127,9 +121,10 @@
         "lake": 6.6,
         "ok_share": 1.0,
         "sun_share": 0.0
-      }
+      },
+      "model": "claude-opus-5-5"
     }
   },
-  "updated": "2026-12-21T23:09:20+00:00",
-  "slot": "2026-12-21-evening"
+  "updated": "2026-12-22T04:52:33+00:00",
+  "slot": "2026-12-22-morning"
 }
