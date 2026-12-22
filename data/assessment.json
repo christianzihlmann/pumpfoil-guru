@@ -1,5 +1,5 @@
 {
-  "slot_done": "2026-12-22T11:08:54+00:00",
+  "slot_done": "2026-12-22T16:52:57+00:00",
   "days": {
     "2026-12-22": {
       "headline": "Glassy Tuesday afternoon, go pumping",
@@ -125,6 +125,6 @@
       "model": "claude-opus-5-5"
     }
   },
-  "updated": "2026-12-22T11:08:54+00:00",
-  "slot": "2026-12-22-midday"
+  "updated": "2026-12-22T16:52:57+00:00",
+  "slot": "2026-12-22-evening"
 }
