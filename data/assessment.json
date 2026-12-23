@@ -1,5 +1,5 @@
 {
-  "slot_done": "2026-12-23T11:08:35+00:00",
+  "slot_done": "2026-12-23T16:52:49+00:00",
   "days": {
     "2026-12-23": {
       "headline": "Flat water till sunset",
@@ -86,12 +86,12 @@
       "model": "claude-opus-5-5"
     },
     "2026-12-25": {
-      "headline": "Dead flat Christmas Day",
-      "subline": "Rain until 10:00, then glassy. Air 6–8 °C, lake 6 °C.",
+      "headline": "Dead Flat Water. Go Pumping!",
+      "subline": "Wind under 5 km/h all day. Air 5–8 °C, lake 6 °C.",
       "source": "model",
-      "written": "2026-12-23T04:52:39+00:00",
-      "slot": "2026-12-23-morning",
-      "sig": "[\"good\", [\"FLAT\", \"m\", \"a\"], [\"RAIN\", \"m\", \"m\"]]",
+      "written": "2026-12-23T16:52:49+00:00",
+      "slot": "2026-12-23-evening",
+      "sig": "[\"good\", [\"FLAT\", \"m\", \"a\"]]",
       "points": [
         {
           "theme": "FLAT",
@@ -100,14 +100,8 @@
           "to": "16:47"
         },
         {
-          "theme": "RAIN",
-          "text": "Rain until 10:00.",
-          "from": "08:15",
-          "to": "10:00"
-        },
-        {
           "theme": "TEMP",
-          "text": "Air 6–8 °C. Lake 6 °C.",
+          "text": "Air 5–8 °C. Lake 6 °C.",
           "from": null,
           "to": null
         }
@@ -115,22 +109,22 @@
       "facts": {
         "window": "08:15–16:47",
         "mood": "good",
-        "tmin": 5.6,
-        "tmax": 8.4,
+        "tmin": 4.6,
+        "tmax": 8.0,
         "wind": [
           1,
-          5
+          4
         ],
         "gust_max": 9,
-        "uv_max": 0.6,
-        "aqi_max": 24,
+        "uv_max": 0.4,
+        "aqi_max": 25,
         "lake": 6.5,
-        "ok_share": 0.78,
+        "ok_share": 1.0,
         "sun_share": 0.0
       },
       "model": "claude-opus-5-5"
     }
   },
-  "updated": "2026-12-23T11:08:35+00:00",
-  "slot": "2026-12-23-midday"
+  "updated": "2026-12-23T16:52:49+00:00",
+  "slot": "2026-12-23-evening"
 }
