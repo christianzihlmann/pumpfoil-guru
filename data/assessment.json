@@ -1,45 +1,6 @@
 {
   "slot_done": "2026-12-25T16:52:49+00:00",
   "days": {
-    "2026-12-25": {
-      "headline": "Flat Christmas afternoon, go pump",
-      "subline": "Wind under 5 km/h until sunset. Air 9–10 °C, lake 6 °C.",
-      "source": "model",
-      "written": "2026-12-25T11:09:07+00:00",
-      "slot": "2026-12-25-midday",
-      "sig": "[\"good\", [\"FLAT\", \"d\", \"a\"]]",
-      "points": [
-        {
-          "theme": "FLAT",
-          "text": "Dead flat for the rest of the day: wind under 5 km/h.",
-          "from": "12:09",
-          "to": "16:47"
-        },
-        {
-          "theme": "TEMP",
-          "text": "Air 9–10 °C. Lake 6 °C.",
-          "from": null,
-          "to": null
-        }
-      ],
-      "facts": {
-        "window": "12:09–16:47",
-        "mood": "good",
-        "tmin": 8.8,
-        "tmax": 10.0,
-        "wind": [
-          2,
-          4
-        ],
-        "gust_max": 8,
-        "uv_max": 1.6,
-        "aqi_max": 21,
-        "lake": 6.5,
-        "ok_share": 1.0,
-        "sun_share": 0.0
-      },
-      "model": "claude-opus-5-5"
-    },
     "2026-12-26": {
       "headline": "Boxing Day lost in fog",
       "subline": "Visibility down to 0.1 km all day, though the water stays flat.",
@@ -147,8 +108,58 @@
         "sun_share": 0.11
       },
       "model": "claude-opus-5-5"
+    },
+    "2026-12-28": {
+      "headline": "Snow on the lake.",
+      "subline": "Flat water all day: 4–7 km/h, no chop at the dock.",
+      "source": "placeholder",
+      "written": "2026-12-25T23:08:35+00:00",
+      "slot": null,
+      "sig": null,
+      "points": [
+        {
+          "theme": "SNOW",
+          "text": "Snow until 10:00.",
+          "from": "08:16",
+          "to": "10:00"
+        },
+        {
+          "theme": "FLAT",
+          "text": "Flat water all day: 4–7 km/h, no chop at the dock.",
+          "from": "08:16",
+          "to": "16:49"
+        },
+        {
+          "theme": "COLD",
+          "text": "Frosty start: 2 °C.",
+          "from": null,
+          "to": null
+        },
+        {
+          "theme": "TEMP",
+          "text": "Air 2–6 °C. Lake 7 °C.",
+          "from": null,
+          "to": null
+        }
+      ],
+      "facts": {
+        "window": "08:16–16:49",
+        "mood": "good",
+        "tmin": 1.6,
+        "tmax": 5.7,
+        "wind": [
+          4,
+          7
+        ],
+        "gust_max": 16,
+        "uv_max": 1.6,
+        "aqi_max": 25,
+        "lake": 6.7,
+        "ok_share": 0.78,
+        "sun_share": 0.0
+      }
     }
   },
-  "updated": "2026-12-25T16:52:49+00:00",
+  "updated": "2026-12-25T23:08:35+00:00",
   "slot": "2026-12-25-evening"
 }
