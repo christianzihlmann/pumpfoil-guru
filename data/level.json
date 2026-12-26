@@ -2,26 +2,26 @@
   "source": "Groupe E — Seepegel-Prognose Schiffenensee",
   "source_url": "https://www.groupe-e.ch/de/ueber-groupe-e/wasserstand-seen/schiffenen",
   "kind": "forecast_band",
-  "fetched": "2026-12-25T23:52:40+00:00",
+  "fetched": "2026-12-26T00:08:34+00:00",
   "forecast": [
     {
       "date": "26.12.2026",
-      "min": 528.87,
-      "max": 529.59
+      "min": 528.88,
+      "max": 529.6
     },
     {
       "date": "27.12.2026",
-      "min": 528.61,
-      "max": 528.96
+      "min": 528.62,
+      "max": 528.97
     },
     {
       "date": "28.12.2026",
-      "min": 528.63,
+      "min": 528.64,
       "max": 528.78
     },
     {
       "date": "29.12.2026",
-      "min": 528.75,
+      "min": 528.76,
       "max": 528.89
     }
   ],
@@ -111,7 +111,7 @@
     "note": "Oberflaechentemperatur des Sees, mit Erlaubnis von appery.ch"
   },
   "hydro_error": {
-    "time": "2026-12-25T23:53:16+00:00",
+    "time": "2026-12-26T00:08:56+00:00",
     "error": "403 Client Error: Forbidden for url: https://api.existenz.ch/apiv1/hydro/latest?locations=2119,2215,2467,2179&parameters=height,flow,temperature&app=pumpfoil.guru&version=1.0"
   },
   "rowing": {
@@ -162,7 +162,7 @@
     "25.12.2026": 529.54
   },
   "rain_error": {
-    "time": "2026-12-25T23:53:17+00:00",
+    "time": "2026-12-26T00:09:01+00:00",
     "error": "Expecting value: line 1 column 1 (char 0)"
   }
 }
