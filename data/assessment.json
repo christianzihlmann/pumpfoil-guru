@@ -1,41 +1,41 @@
 {
-  "slot_done": "2026-12-26T04:52:40+00:00",
+  "slot_done": "2026-12-26T11:08:51+00:00",
   "days": {
     "2026-12-26": {
-      "headline": "Flat water, zero visibility",
-      "subline": "Fog all day, visibility down to 0.1 km. Air 3–6 °C, lake 6 °C.",
+      "headline": "Flat but socked in fog",
+      "subline": "Fog for the rest of the day, visibility down to 0.1 km. Wind under 5 km/h.",
       "source": "model",
-      "written": "2026-12-26T04:52:40+00:00",
-      "slot": "2026-12-26-morning",
-      "sig": "[\"poor\", [\"FOG\", \"m\", \"a\"], [\"FLAT\", \"m\", \"a\"]]",
+      "written": "2026-12-26T11:08:51+00:00",
+      "slot": "2026-12-26-midday",
+      "sig": "[\"poor\", [\"FOG\", \"d\", \"a\"], [\"FLAT\", \"d\", \"a\"]]",
       "points": [
         {
           "theme": "FOG",
-          "text": "Fog all day, visibility down to 0.1 km.",
-          "from": "08:15",
+          "text": "Fog for the rest of the day, visibility down to 0.1 km.",
+          "from": "12:08",
           "to": "16:48"
         },
         {
           "theme": "FLAT",
-          "text": "Dead flat all day: wind under 5 km/h.",
-          "from": "08:15",
+          "text": "Dead flat for the rest of the day: wind under 5 km/h.",
+          "from": "12:08",
           "to": "16:48"
         },
         {
           "theme": "TEMP",
-          "text": "Air 3–6 °C. Lake 6 °C.",
+          "text": "Air 4–6 °C. Lake 6 °C.",
           "from": null,
           "to": null
         }
       ],
       "facts": {
-        "window": "08:15–16:48",
+        "window": "12:08–16:48",
         "mood": "poor",
-        "tmin": 2.7,
-        "tmax": 6.5,
+        "tmin": 4.3,
+        "tmax": 6.0,
         "wind": [
           1,
-          3
+          4
         ],
         "gust_max": 7,
         "uv_max": 1.6,
@@ -47,34 +47,34 @@
       "model": "claude-opus-5-5"
     },
     "2026-12-27": {
-      "headline": "Rain clears, flat water follows",
-      "subline": "Rain until 09:00, then flat 09:00–11:00 and from 12:00.",
+      "headline": "Offshore Sunday, flat all day",
+      "subline": "Rain until 10:00, then light offshore 12–19 km/h. Flat water from 15:00.",
       "source": "model",
-      "written": "2026-12-26T04:52:40+00:00",
-      "slot": "2026-12-26-morning",
-      "sig": "[\"good\", [\"FLAT\", \"m\", \"a\"], [\"OFFSHORE\", \"m\", \"d\"], [\"RAIN\", \"m\", \"m\"]]",
+      "written": "2026-12-26T11:08:51+00:00",
+      "slot": "2026-12-26-midday",
+      "sig": "[\"good\", [\"FLAT\", \"a\", \"a\"], [\"OFFSHORE\", \"m\", \"a\"], [\"RAIN\", \"m\", \"m\"]]",
       "points": [
         {
           "theme": "FLAT",
-          "text": "Flat water 09:00–11:00 and from 12:00: 6–12 km/h, no chop at the dock.",
-          "from": "09:00",
+          "text": "Flat water from 15:00: 10 km/h, no chop at the dock.",
+          "from": "15:00",
           "to": "16:49"
         },
         {
           "theme": "OFFSHORE",
-          "text": "Light offshore breeze until 09:00 and 11:00–12:00, 14 km/h: flat at the dock.",
+          "text": "Light offshore breeze until 15:00, 12–19 km/h: flat at the dock.",
           "from": "08:15",
-          "to": "12:00"
+          "to": "15:00"
         },
         {
           "theme": "RAIN",
-          "text": "Rain until 09:00.",
+          "text": "Rain until 10:00.",
           "from": "08:15",
-          "to": "09:00"
+          "to": "10:00"
         },
         {
           "theme": "TEMP",
-          "text": "Air 5–6 °C. Lake 6 °C.",
+          "text": "Air 5–7 °C. Lake 6 °C.",
           "from": null,
           "to": null
         }
@@ -82,44 +82,50 @@
       "facts": {
         "window": "08:15–16:49",
         "mood": "good",
-        "tmin": 4.8,
-        "tmax": 6.1,
+        "tmin": 5.0,
+        "tmax": 6.6,
         "wind": [
-          6,
-          14
+          9,
+          19
         ],
-        "gust_max": 27,
+        "gust_max": 32,
         "uv_max": 1.5,
         "aqi_max": 21,
         "lake": 6.5,
-        "ok_share": 0.89,
-        "sun_share": 0.0
+        "ok_share": 0.78,
+        "sun_share": 0.11
       },
       "model": "claude-opus-5-5"
     },
     "2026-12-28": {
-      "headline": "Dead flat Monday, go pumping",
-      "subline": "Flat until 13:00 and from 15:00, light offshore 13:00–15:00 in between.",
+      "headline": "Offshore breeze, then glass",
+      "subline": "Rain 09:00–10:00, offshore 13–16 km/h until 15:00, then flat water.",
       "source": "model",
-      "written": "2026-12-26T04:52:40+00:00",
-      "slot": "2026-12-26-morning",
-      "sig": "[\"good\", [\"FLAT\", \"m\", \"a\"], [\"OFFSHORE\", \"d\", \"a\"]]",
+      "written": "2026-12-26T11:08:51+00:00",
+      "slot": "2026-12-26-midday",
+      "sig": "[\"good\", [\"FLAT\", \"a\", \"a\"], [\"OFFSHORE\", \"m\", \"a\"], [\"RAIN\", \"m\", \"m\"]]",
       "points": [
         {
           "theme": "FLAT",
-          "text": "Flat water until 13:00 and from 15:00: 9–11 km/h, no chop at the dock.",
-          "from": "08:16",
+          "text": "Flat water from 15:00: 11 km/h, no chop at the dock.",
+          "from": "15:00",
           "to": "16:49"
         },
         {
           "theme": "OFFSHORE",
-          "text": "Light offshore breeze 13:00–15:00, 12 km/h: flat at the dock.",
-          "from": "13:00",
+          "text": "Light offshore breeze until 15:00, 13–16 km/h: flat at the dock.",
+          "from": "08:16",
           "to": "15:00"
         },
         {
+          "theme": "RAIN",
+          "text": "Rain 09:00–10:00.",
+          "from": "09:00",
+          "to": "10:00"
+        },
+        {
           "theme": "TEMP",
-          "text": "Air 5–8 °C. Lake 6 °C.",
+          "text": "Air 6–8 °C. Lake 6 °C.",
           "from": null,
           "to": null
         }
@@ -127,22 +133,22 @@
       "facts": {
         "window": "08:16–16:49",
         "mood": "good",
-        "tmin": 5.4,
-        "tmax": 7.8,
+        "tmin": 6.4,
+        "tmax": 8.1,
         "wind": [
-          9,
-          12
+          10,
+          16
         ],
-        "gust_max": 25,
-        "uv_max": 1.6,
+        "gust_max": 31,
+        "uv_max": 1.4,
         "aqi_max": 25,
         "lake": 6.5,
-        "ok_share": 1.0,
+        "ok_share": 0.89,
         "sun_share": 0.0
       },
       "model": "claude-opus-5-5"
     }
   },
-  "updated": "2026-12-26T04:52:40+00:00",
-  "slot": "2026-12-26-morning"
+  "updated": "2026-12-26T11:08:51+00:00",
+  "slot": "2026-12-26-midday"
 }
