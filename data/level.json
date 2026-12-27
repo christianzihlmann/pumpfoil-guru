@@ -2,7 +2,7 @@
   "source": "Groupe E — Seepegel-Prognose Schiffenensee",
   "source_url": "https://www.groupe-e.ch/de/ueber-groupe-e/wasserstand-seen/schiffenen",
   "kind": "forecast_band",
-  "fetched": "2026-12-27T20:02:25+00:00",
+  "fetched": "2026-12-27T20:08:24+00:00",
   "forecast": [
     {
       "date": "27.12.2026",
@@ -11,7 +11,7 @@
     },
     {
       "date": "28.12.2026",
-      "min": 529.05,
+      "min": 529.06,
       "max": 529.18
     },
     {
@@ -36,16 +36,16 @@
     "name": "Saane – Laupen",
     "unit": "m3/s",
     "flow": 11.39,
-    "time": "2026-12-27T19:50:00+00:00",
+    "time": "2026-12-27T20:00:00+00:00",
     "stats": {
-      "n": 5682,
+      "n": 5683,
       "days": 127.2,
       "enough": true,
       "min": 6.75,
       "p10": 7.16,
       "p25": 7.51,
       "median": 10.06,
-      "p75": 35.47,
+      "p75": 35.41,
       "p90": 115.47,
       "max": 156.22
     }
@@ -57,17 +57,17 @@
     "wind_model": 6.9,
     "gust_model": 13.3,
     "wind_dir_model": 219.0,
-    "wind_measured": 10.4,
-    "gust_measured": 15.8,
-    "wind_dir_measured": 203.0,
-    "temp_measured": 4.4,
+    "wind_measured": 12.6,
+    "gust_measured": 23.0,
+    "wind_dir_measured": 209.0,
+    "temp_measured": 4.6,
     "radiation_measured": 5.0,
     "vario_grid": 12.04,
     "vario_total": 28.69,
     "vario_unit": "Rp/kWh",
     "vario_source": "Groupe E VARIO, dynamischer Tarif, viertelstuendlich, Vortag publiziert",
     "measured_station": "GRA Fribourg/Grangeneuve, 8.7 km",
-    "time": "2026-12-27T20:02:29+00:00"
+    "time": "2026-12-27T20:08:27+00:00"
   },
   "water": {
     "station": "2467",
@@ -88,7 +88,7 @@
     "station": "2179",
     "name": "Sense – Thörishaus",
     "flow": 5.01,
-    "temperature": 5.26,
+    "temperature": 5.25,
     "note": "mündet unterhalb der Staumauer, aber oberhalb von Laupen — in q2215 enthalten, war nie im See"
   },
   "sarine": {
@@ -97,7 +97,7 @@
     "height": 532.14,
     "flow": 12.79,
     "stats": {
-      "n": 5681,
+      "n": 5682,
       "days": 126.5,
       "enough": true,
       "min": 4.22,
