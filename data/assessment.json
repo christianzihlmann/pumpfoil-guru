@@ -1,45 +1,6 @@
 {
   "slot_done": "2026-12-28T16:52:41+00:00",
   "days": {
-    "2026-12-28": {
-      "headline": "Light offshore, flat afternoon ahead",
-      "subline": "13–18 km/h offshore until sunset, air 8–9 °C, lake 6 °C.",
-      "source": "model",
-      "written": "2026-12-28T11:08:40+00:00",
-      "slot": "2026-12-28-midday",
-      "sig": "[\"good\", [\"OFFSHORE\", \"d\", \"a\"]]",
-      "points": [
-        {
-          "theme": "OFFSHORE",
-          "text": "Light offshore breeze for the rest of the day, 13–18 km/h: flat at the dock.",
-          "from": "12:08",
-          "to": "16:49"
-        },
-        {
-          "theme": "TEMP",
-          "text": "Air 8–9 °C. Lake 6 °C.",
-          "from": null,
-          "to": null
-        }
-      ],
-      "facts": {
-        "window": "12:08–16:49",
-        "mood": "good",
-        "tmin": 8.0,
-        "tmax": 8.9,
-        "wind": [
-          13,
-          18
-        ],
-        "gust_max": 34,
-        "uv_max": 1.4,
-        "aqi_max": 26,
-        "lake": 6.4,
-        "ok_share": 1.0,
-        "sun_share": 0.0
-      },
-      "model": "claude-opus-5-5"
-    },
     "2026-12-29": {
       "headline": "Fog till ten, then flat",
       "subline": "Frosty 2 °C start, flat until 12:00 and again from 14:00.",
@@ -153,8 +114,70 @@
         "sun_share": 0.0
       },
       "model": "claude-opus-5-5"
+    },
+    "2026-12-31": {
+      "headline": "Go winging instead!",
+      "subline": "Best window 09:00–12:00.",
+      "source": "placeholder",
+      "written": "2026-12-28T23:08:36+00:00",
+      "slot": null,
+      "sig": null,
+      "points": [
+        {
+          "theme": "WING",
+          "text": "Wingable offshore wind 13:00–16:00: 26–28 km/h, gusts to 58. Flat at the dock, tough pumping back.",
+          "from": "13:00",
+          "to": "16:00"
+        },
+        {
+          "theme": "BEST",
+          "text": "Best window 09:00–12:00.",
+          "from": "09:00",
+          "to": "12:00"
+        },
+        {
+          "theme": "OFFSHORE",
+          "text": "Strong offshore wind 12:00–13:00 and from 16:00, 24 km/h, gusts to 56: flat at the dock, tough pumping back.",
+          "from": "12:00",
+          "to": "16:52"
+        },
+        {
+          "theme": "OFFSHORE",
+          "text": "Light offshore breeze until 12:00, 16–22 km/h: flat at the dock.",
+          "from": "08:16",
+          "to": "12:00"
+        },
+        {
+          "theme": "RAIN",
+          "text": "Changeable: showers until 09:00 and 12:00–15:00 and from 16:00, dry in between.",
+          "from": "08:16",
+          "to": "16:52"
+        },
+        {
+          "theme": "TEMP",
+          "text": "Air 4–6 °C. Lake 6 °C.",
+          "from": null,
+          "to": null
+        }
+      ],
+      "facts": {
+        "window": "08:16–16:52",
+        "mood": "mixed",
+        "tmin": 4.2,
+        "tmax": 6.0,
+        "wind": [
+          16,
+          28
+        ],
+        "gust_max": 58,
+        "uv_max": 1.4,
+        "aqi_max": 25,
+        "lake": 6.5,
+        "ok_share": 0.44,
+        "sun_share": 0.11
+      }
     }
   },
-  "updated": "2026-12-28T16:52:41+00:00",
+  "updated": "2026-12-28T23:08:36+00:00",
   "slot": "2026-12-28-evening"
 }
