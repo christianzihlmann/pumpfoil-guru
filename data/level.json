@@ -2,7 +2,7 @@
   "source": "Groupe E — Seepegel-Prognose Schiffenensee",
   "source_url": "https://www.groupe-e.ch/de/ueber-groupe-e/wasserstand-seen/schiffenen",
   "kind": "forecast_band",
-  "fetched": "2026-12-28T03:52:25+00:00",
+  "fetched": "2026-12-28T04:08:23+00:00",
   "forecast": [
     {
       "date": "28.12.2026",
@@ -36,38 +36,38 @@
     "name": "Saane – Laupen",
     "unit": "m3/s",
     "flow": 11.01,
-    "time": "2026-12-28T03:40:00+00:00",
+    "time": "2026-12-28T04:00:00+00:00",
     "stats": {
-      "n": 5696,
+      "n": 5697,
       "days": 127.5,
       "enough": true,
       "min": 6.75,
       "p10": 7.16,
       "p25": 7.51,
       "median": 10.06,
-      "p75": 35.05,
-      "p90": 115.4,
+      "p75": 35.03,
+      "p90": 115.39,
       "max": 156.22
     }
   },
   "air": {
     "source": "Open-Meteo (Modell) + MeteoSchweiz GRA (Messung)",
     "uv_index": 0.0,
-    "european_aqi": 18.0,
+    "european_aqi": 19.0,
     "wind_model": 11.6,
     "gust_model": 19.8,
     "wind_dir_model": 216.0,
-    "wind_measured": 9.7,
-    "gust_measured": 14.4,
-    "wind_dir_measured": 212.0,
-    "temp_measured": 4.9,
-    "radiation_measured": 4.0,
-    "vario_grid": 6.26,
-    "vario_total": 18.21,
+    "wind_measured": 14.4,
+    "gust_measured": 19.8,
+    "wind_dir_measured": 218.0,
+    "temp_measured": 5.1,
+    "radiation_measured": 5.0,
+    "vario_grid": 6.8,
+    "vario_total": 18.75,
     "vario_unit": "Rp/kWh",
     "vario_source": "Groupe E VARIO, dynamischer Tarif, viertelstuendlich, Vortag publiziert",
     "measured_station": "GRA Fribourg/Grangeneuve, 8.7 km",
-    "time": "2026-12-28T03:52:34+00:00"
+    "time": "2026-12-28T04:08:26+00:00"
   },
   "water": {
     "station": "2467",
@@ -87,8 +87,8 @@
   "sense": {
     "station": "2179",
     "name": "Sense – Thörishaus",
-    "flow": 4.7,
-    "temperature": 5.0,
+    "flow": 4.68,
+    "temperature": 4.99,
     "note": "mündet unterhalb der Staumauer, aber oberhalb von Laupen — in q2215 enthalten, war nie im See"
   },
   "sarine": {
@@ -97,14 +97,14 @@
     "height": 531.95,
     "flow": 4.92,
     "stats": {
-      "n": 5695,
+      "n": 5696,
       "days": 126.8,
       "enough": true,
       "min": 4.22,
       "p10": 4.65,
       "p25": 4.84,
       "median": 5.13,
-      "p75": 39.5,
+      "p75": 39.47,
       "p90": 68.38,
       "max": 217.43
     },
