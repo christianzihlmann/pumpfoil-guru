@@ -2,7 +2,7 @@
   "source": "Groupe E — Seepegel-Prognose Schiffenensee",
   "source_url": "https://www.groupe-e.ch/de/ueber-groupe-e/wasserstand-seen/schiffenen",
   "kind": "forecast_band",
-  "fetched": "2026-12-28T06:52:33+00:00",
+  "fetched": "2026-12-28T07:08:25+00:00",
   "forecast": [
     {
       "date": "28.12.2026",
@@ -36,16 +36,16 @@
     "name": "Saane – Laupen",
     "unit": "m3/s",
     "flow": 10.94,
-    "time": "2026-12-28T06:40:00+00:00",
+    "time": "2026-12-28T07:00:00+00:00",
     "stats": {
-      "n": 5703,
+      "n": 5704,
       "days": 127.7,
       "enough": true,
       "min": 6.75,
       "p10": 7.16,
       "p25": 7.51,
       "median": 10.06,
-      "p75": 34.98,
+      "p75": 34.96,
       "p90": 115.33,
       "max": 156.22
     }
@@ -53,21 +53,21 @@
   "air": {
     "source": "Open-Meteo (Modell) + MeteoSchweiz GRA (Messung)",
     "uv_index": 0.0,
-    "european_aqi": 22.0,
-    "wind_model": 13.5,
+    "european_aqi": 23.0,
+    "wind_model": 13.7,
     "gust_model": 23.8,
-    "wind_dir_model": 224.0,
-    "wind_measured": 7.2,
-    "gust_measured": 11.5,
-    "wind_dir_measured": 214.0,
+    "wind_dir_model": 225.0,
+    "wind_measured": 6.5,
+    "gust_measured": 11.2,
+    "wind_dir_measured": 193.0,
     "temp_measured": 6.0,
     "radiation_measured": 5.0,
-    "vario_grid": 10.87,
-    "vario_total": 27.52,
+    "vario_grid": 11.07,
+    "vario_total": 27.72,
     "vario_unit": "Rp/kWh",
     "vario_source": "Groupe E VARIO, dynamischer Tarif, viertelstuendlich, Vortag publiziert",
     "measured_station": "GRA Fribourg/Grangeneuve, 8.7 km",
-    "time": "2026-12-28T06:52:45+00:00"
+    "time": "2026-12-28T07:08:27+00:00"
   },
   "water": {
     "station": "2467",
@@ -88,7 +88,7 @@
     "station": "2179",
     "name": "Sense – Thörishaus",
     "flow": 4.62,
-    "temperature": 5.01,
+    "temperature": 5.02,
     "note": "mündet unterhalb der Staumauer, aber oberhalb von Laupen — in q2215 enthalten, war nie im See"
   },
   "sarine": {
@@ -97,14 +97,14 @@
     "height": 531.95,
     "flow": 4.92,
     "stats": {
-      "n": 5702,
+      "n": 5703,
       "days": 127.0,
       "enough": true,
       "min": 4.22,
       "p10": 4.65,
       "p25": 4.84,
       "median": 5.13,
-      "p75": 39.41,
+      "p75": 39.38,
       "p90": 68.38,
       "max": 217.43
     },
