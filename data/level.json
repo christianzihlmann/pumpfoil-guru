@@ -2,7 +2,7 @@
   "source": "Groupe E — Seepegel-Prognose Schiffenensee",
   "source_url": "https://www.groupe-e.ch/de/ueber-groupe-e/wasserstand-seen/schiffenen",
   "kind": "forecast_band",
-  "fetched": "2026-12-29T22:08:27+00:00",
+  "fetched": "2026-12-29T22:27:16+00:00",
   "forecast": [
     {
       "date": "29.12.2026",
@@ -36,9 +36,9 @@
     "name": "Saane – Laupen",
     "unit": "m3/s",
     "flow": 10.17,
-    "time": "2026-12-29T22:00:00+00:00",
+    "time": "2026-12-29T22:10:00+00:00",
     "stats": {
-      "n": 5772,
+      "n": 5773,
       "days": 129.3,
       "enough": true,
       "min": 6.75,
@@ -57,17 +57,17 @@
     "wind_model": 6.0,
     "gust_model": 10.8,
     "wind_dir_model": 237.0,
-    "wind_measured": 7.2,
-    "gust_measured": 13.3,
-    "wind_dir_measured": 245.0,
+    "wind_measured": 8.6,
+    "gust_measured": 19.8,
+    "wind_dir_measured": 239.0,
     "temp_measured": 5.0,
     "radiation_measured": 5.0,
-    "vario_grid": 10.18,
-    "vario_total": 22.13,
+    "vario_grid": 11.34,
+    "vario_total": 23.29,
     "vario_unit": "Rp/kWh",
     "vario_source": "Groupe E VARIO, dynamischer Tarif, viertelstuendlich, Vortag publiziert",
     "measured_station": "GRA Fribourg/Grangeneuve, 8.7 km",
-    "time": "2026-12-29T22:08:30+00:00"
+    "time": "2026-12-29T22:27:19+00:00"
   },
   "water": {
     "station": "2467",
@@ -88,7 +88,7 @@
     "station": "2179",
     "name": "Sense – Thörishaus",
     "flow": 3.73,
-    "temperature": 5.74,
+    "temperature": 5.73,
     "note": "mündet unterhalb der Staumauer, aber oberhalb von Laupen — in q2215 enthalten, war nie im See"
   },
   "sarine": {
@@ -97,7 +97,7 @@
     "height": 531.95,
     "flow": 4.87,
     "stats": {
-      "n": 5771,
+      "n": 5772,
       "days": 128.6,
       "enough": true,
       "min": 4.22,
