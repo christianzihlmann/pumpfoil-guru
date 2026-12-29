@@ -2,27 +2,27 @@
   "source": "Groupe E — Seepegel-Prognose Schiffenensee",
   "source_url": "https://www.groupe-e.ch/de/ueber-groupe-e/wasserstand-seen/schiffenen",
   "kind": "forecast_band",
-  "fetched": "2026-12-29T07:52:26+00:00",
+  "fetched": "2026-12-29T08:08:36+00:00",
   "forecast": [
     {
       "date": "29.12.2026",
       "min": 529.08,
-      "max": 529.17
+      "max": 529.18
     },
     {
       "date": "30.12.2026",
-      "min": 529.17,
-      "max": 529.42
+      "min": 529.18,
+      "max": 529.28
     },
     {
       "date": "31.12.2026",
-      "min": 529.43,
-      "max": 529.67
+      "min": 529.28,
+      "max": 529.5
     },
     {
       "date": "01.01.2027",
-      "min": 529.66,
-      "max": 530.02
+      "min": 529.49,
+      "max": 529.9
     }
   ],
   "manual": {
@@ -36,38 +36,38 @@
     "name": "Saane – Laupen",
     "unit": "m3/s",
     "flow": 10.42,
-    "time": "2026-12-29T07:40:00+00:00",
+    "time": "2026-12-29T08:00:00+00:00",
     "stats": {
-      "n": 5744,
+      "n": 5745,
       "days": 128.7,
       "enough": true,
       "min": 6.75,
       "p10": 7.16,
       "p25": 7.51,
       "median": 10.13,
-      "p75": 33.92,
+      "p75": 33.88,
       "p90": 115.33,
       "max": 156.22
     }
   },
   "air": {
     "source": "Open-Meteo (Modell) + MeteoSchweiz GRA (Messung)",
-    "uv_index": 0.05,
-    "european_aqi": 18.0,
+    "uv_index": 0.15,
+    "european_aqi": 21.0,
     "wind_model": 5.2,
     "gust_model": 9.0,
-    "wind_dir_model": 205.0,
-    "wind_measured": 4.7,
-    "gust_measured": 7.2,
-    "wind_dir_measured": 255.0,
-    "temp_measured": 3.7,
-    "radiation_measured": 11.0,
-    "vario_grid": 11.59,
-    "vario_total": 28.24,
+    "wind_dir_model": 214.0,
+    "wind_measured": 6.1,
+    "gust_measured": 8.6,
+    "wind_dir_measured": 216.0,
+    "temp_measured": 4.0,
+    "radiation_measured": 21.0,
+    "vario_grid": 11.49,
+    "vario_total": 28.14,
     "vario_unit": "Rp/kWh",
     "vario_source": "Groupe E VARIO, dynamischer Tarif, viertelstuendlich, Vortag publiziert",
     "measured_station": "GRA Fribourg/Grangeneuve, 8.7 km",
-    "time": "2026-12-29T07:52:28+00:00"
+    "time": "2026-12-29T08:08:40+00:00"
   },
   "water": {
     "station": "2467",
@@ -87,24 +87,24 @@
   "sense": {
     "station": "2179",
     "name": "Sense – Thörishaus",
-    "flow": 4.04,
-    "temperature": 5.14,
+    "flow": 4.02,
+    "temperature": 5.15,
     "note": "mündet unterhalb der Staumauer, aber oberhalb von Laupen — in q2215 enthalten, war nie im See"
   },
   "sarine": {
     "station": "2119",
     "name": "Sarine – Fribourg",
-    "height": 532.13,
-    "flow": 12.58,
+    "height": 532.0,
+    "flow": 6.39,
     "stats": {
-      "n": 5743,
+      "n": 5744,
       "days": 128.0,
       "enough": true,
       "min": 4.22,
       "p10": 4.65,
       "p25": 4.84,
       "median": 5.13,
-      "p75": 38.22,
+      "p75": 38.19,
       "p90": 68.25,
       "max": 217.43
     },
