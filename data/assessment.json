@@ -1,31 +1,31 @@
 {
-  "slot_done": "2027-01-01T04:52:59+00:00",
+  "slot_done": "2027-01-01T11:09:17+00:00",
   "days": {
     "2027-01-01": {
-      "headline": "Offshore picks up at noon",
-      "subline": "Best window until 14:00, light offshore first. Rain from 14:00, gusts to 49.",
+      "headline": "Strong offshore, gusts to 50",
+      "subline": "Best window until 14:00, then rain. Lighter breeze 15:00–16:00.",
       "source": "model",
-      "written": "2027-01-01T04:52:59+00:00",
-      "slot": "2027-01-01-morning",
-      "sig": "[\"mixed\", [\"OFFSHORE\", \"d\", \"a\"], [\"BEST\", \"m\", \"a\"], [\"OFFSHORE\", \"m\", \"d\"], [\"RAIN\", \"a\", \"a\"], [\"COLD\", \"\", \"\"]]",
+      "written": "2027-01-01T11:09:17+00:00",
+      "slot": "2027-01-01-midday",
+      "sig": "[\"mixed\", [\"OFFSHORE\", \"d\", \"a\"], [\"BEST\", \"d\", \"a\"], [\"OFFSHORE\", \"a\", \"a\"], [\"RAIN\", \"a\", \"a\"]]",
       "points": [
         {
           "theme": "OFFSHORE",
-          "text": "Strong offshore wind from 12:00, 22–27 km/h, gusts to 49: flat at the dock, tough pumping back.",
-          "from": "12:00",
+          "text": "Strong offshore wind until 15:00 and from 16:00, 22–27 km/h, gusts to 50: flat at the dock, tough pumping back.",
+          "from": "12:09",
           "to": "16:53"
         },
         {
           "theme": "BEST",
           "text": "Best window until 14:00.",
-          "from": "08:16",
+          "from": "12:09",
           "to": "14:00"
         },
         {
           "theme": "OFFSHORE",
-          "text": "Light offshore breeze until 12:00, 14–21 km/h: flat at the dock.",
-          "from": "08:16",
-          "to": "12:00"
+          "text": "Light offshore breeze 15:00–16:00, 22 km/h: flat at the dock.",
+          "from": "15:00",
+          "to": "16:00"
         },
         {
           "theme": "RAIN",
@@ -34,71 +34,65 @@
           "to": "16:53"
         },
         {
-          "theme": "COLD",
-          "text": "Frosty start: 2 °C.",
-          "from": null,
-          "to": null
-        },
-        {
           "theme": "TEMP",
-          "text": "Air 2–4 °C. Lake 6 °C.",
+          "text": "Air 4 °C. Lake 6 °C.",
           "from": null,
           "to": null
         }
       ],
       "facts": {
-        "window": "08:16–16:53",
+        "window": "12:09–16:53",
         "mood": "mixed",
-        "tmin": 1.5,
-        "tmax": 4.3,
+        "tmin": 4.0,
+        "tmax": 4.5,
         "wind": [
-          14,
+          22,
           27
         ],
-        "gust_max": 49,
-        "uv_max": 1.2,
+        "gust_max": 50,
+        "uv_max": 1.3,
         "aqi_max": 29,
         "lake": 6.1,
-        "ok_share": 0.67,
-        "sun_share": 0.22
+        "ok_share": 0.4,
+        "sun_share": 0.0
       },
       "model": "claude-opus-5-5"
     },
     "2027-01-02": {
-      "headline": "Flat, but rain all day",
-      "subline": "Barely a breath, 3–8 km/h. Snow from 16:00, frosty 0 °C start.",
+      "headline": "Freezing, 1 °C at most",
+      "subline": "Flat water all day, but rain until 12:00, then snow.",
       "source": "model",
-      "written": "2027-01-01T04:52:59+00:00",
-      "slot": "2027-01-01-morning",
-      "sig": "[\"poor\", [\"RAIN\", \"m\", \"a\"], [\"SNOW\", \"a\", \"a\"], [\"FLAT\", \"m\", \"a\"], [\"COLD\", \"\", \"\"]]",
+      "written": "2027-01-01T11:09:17+00:00",
+      "slot": "2027-01-01-midday",
+      "sig": "[\"poor\", [\"ICE\", \"\", \"\"], [\"SNOW\", \"d\", \"a\"], [\"FLAT\", \"m\", \"a\"], [\"RAIN\", \"m\", \"d\"]]",
       "points": [
         {
-          "theme": "RAIN",
-          "text": "Rain most of the day.",
-          "from": "09:00",
-          "to": "16:00"
-        },
-        {
-          "theme": "SNOW",
-          "text": "Snow from 16:00.",
-          "from": "16:00",
-          "to": "16:54"
-        },
-        {
-          "theme": "FLAT",
-          "text": "Flat water all day: 3–8 km/h, no chop at the dock.",
-          "from": "08:16",
-          "to": "16:54"
-        },
-        {
-          "theme": "COLD",
-          "text": "Frosty start: 0 °C.",
+          "theme": "ICE",
+          "text": "Freezing: 1 °C at most.",
           "from": null,
           "to": null
         },
         {
+          "theme": "SNOW",
+          "text": "Snow from 12:00.",
+          "from": "12:00",
+          "to": "16:54"
+        },
+        {
+          "theme": "FLAT",
+          "text": "Flat water all day: 0–6 km/h, no chop at the dock.",
+          "from": "08:16",
+          "to": "16:54"
+        },
+        {
+          "theme": "RAIN",
+          "text": "Rain until 12:00.",
+          "from": "08:16",
+          "to": "12:00"
+        },
+        {
           "theme": "TEMP",
-          "text": "Air 0–3 °C. Lake 6 °C.",
+          "text": "Air 0–1 °C. Lake 6 °C.",
           "from": null,
           "to": null
         }
@@ -106,17 +100,17 @@
       "facts": {
         "window": "08:16–16:54",
         "mood": "poor",
-        "tmin": 0.4,
-        "tmax": 2.9,
+        "tmin": 0.2,
+        "tmax": 1.3,
         "wind": [
-          3,
-          8
+          0,
+          6
         ],
-        "gust_max": 16,
-        "uv_max": 0.6,
+        "gust_max": 15,
+        "uv_max": 0.5,
         "aqi_max": 27,
         "lake": 6.1,
-        "ok_share": 0.11,
+        "ok_share": 0.0,
         "sun_share": 0.0
       },
       "model": "claude-opus-5-5"
@@ -173,6 +167,6 @@
       "model": "claude-opus-5-5"
     }
   },
-  "updated": "2027-01-01T04:52:59+00:00",
-  "slot": "2027-01-01-morning"
+  "updated": "2027-01-01T11:09:17+00:00",
+  "slot": "2027-01-01-midday"
 }
