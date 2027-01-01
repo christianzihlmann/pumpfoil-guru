@@ -2,7 +2,7 @@
   "source": "Groupe E — Seepegel-Prognose Schiffenensee",
   "source_url": "https://www.groupe-e.ch/de/ueber-groupe-e/wasserstand-seen/schiffenen",
   "kind": "forecast_band",
-  "fetched": "2027-01-01T01:08:26+00:00",
+  "fetched": "2027-01-01T01:23:33+00:00",
   "forecast": [
     {
       "date": "01.01.2027",
@@ -35,10 +35,10 @@
     "station": "2215",
     "name": "Saane – Laupen",
     "unit": "m3/s",
-    "flow": 14.8,
-    "time": "2027-01-01T01:00:00+00:00",
+    "flow": 14.76,
+    "time": "2027-01-01T01:10:00+00:00",
     "stats": {
-      "n": 5864,
+      "n": 5865,
       "days": 131.4,
       "enough": true,
       "min": 6.75,
@@ -46,7 +46,7 @@
       "p25": 7.54,
       "median": 10.13,
       "p75": 31.31,
-      "p90": 115.14,
+      "p90": 115.12,
       "max": 156.22
     }
   },
@@ -54,20 +54,20 @@
     "source": "Open-Meteo (Modell) + MeteoSchweiz GRA (Messung)",
     "uv_index": 0.0,
     "european_aqi": 23.0,
-    "wind_model": 20.9,
-    "gust_model": 52.9,
+    "wind_model": 21.4,
+    "gust_model": 41.4,
     "wind_dir_model": 228.0,
-    "wind_measured": 29.2,
-    "gust_measured": 43.9,
-    "wind_dir_measured": 228.0,
+    "wind_measured": 33.5,
+    "gust_measured": 49.7,
+    "wind_dir_measured": 221.0,
     "temp_measured": 1.4,
     "radiation_measured": 5.0,
-    "vario_grid": 5.47,
-    "vario_total": 18.68,
+    "vario_grid": 4.39,
+    "vario_total": 17.6,
     "vario_unit": "Rp/kWh",
     "vario_source": "Groupe E VARIO, dynamischer Tarif, viertelstuendlich, Vortag publiziert",
     "measured_station": "GRA Fribourg/Grangeneuve, 8.7 km",
-    "time": "2027-01-01T01:08:29+00:00"
+    "time": "2027-01-01T01:23:36+00:00"
   },
   "water": {
     "station": "2467",
@@ -87,8 +87,8 @@
   "sense": {
     "station": "2179",
     "name": "Sense – Thörishaus",
-    "flow": 8.1,
-    "temperature": 3.88,
+    "flow": 8.04,
+    "temperature": 3.87,
     "note": "mündet unterhalb der Staumauer, aber oberhalb von Laupen — in q2215 enthalten, war nie im See"
   },
   "sarine": {
@@ -97,7 +97,7 @@
     "height": 532.14,
     "flow": 12.93,
     "stats": {
-      "n": 5863,
+      "n": 5864,
       "days": 130.7,
       "enough": true,
       "min": 4.22,
