@@ -1,70 +1,13 @@
 {
-  "slot_done": "2027-01-02T04:53:28+00:00",
+  "slot_done": "2027-01-02T11:08:33+00:00",
   "days": {
     "2027-01-02": {
-      "headline": "Brief fog at 11:00, flat water",
-      "subline": "Showers 09:00–10:00 and 12:00–16:00, dry in between. Wind just 2–6 km/h.",
+      "headline": "Freezing rain, 1 °C at most",
+      "subline": "Rain most of the day, snow from 16:00. Dead flat, wind under 5 km/h.",
       "source": "model",
-      "written": "2027-01-02T04:53:28+00:00",
-      "slot": "2027-01-02-morning",
-      "sig": "[\"mixed\", [\"FOG\", \"d\", \"d\"], [\"FLAT\", \"m\", \"a\"], [\"RAIN\", \"m\", \"a\"], [\"COLD\", \"\", \"\"]]",
-      "points": [
-        {
-          "theme": "FOG",
-          "text": "Fog 11:00–12:00, visibility down to 0.5 km.",
-          "from": "11:00",
-          "to": "12:00"
-        },
-        {
-          "theme": "FLAT",
-          "text": "Flat water all day: 2–6 km/h, no chop at the dock.",
-          "from": "08:16",
-          "to": "16:54"
-        },
-        {
-          "theme": "RAIN",
-          "text": "Changeable: showers 09:00–10:00 and 12:00–16:00, dry in between.",
-          "from": "09:00",
-          "to": "16:00"
-        },
-        {
-          "theme": "COLD",
-          "text": "Frosty start: 2 °C.",
-          "from": null,
-          "to": null
-        },
-        {
-          "theme": "TEMP",
-          "text": "Air 2–3 °C. Lake 6 °C.",
-          "from": null,
-          "to": null
-        }
-      ],
-      "facts": {
-        "window": "08:16–16:54",
-        "mood": "mixed",
-        "tmin": 1.8,
-        "tmax": 2.6,
-        "wind": [
-          2,
-          6
-        ],
-        "gust_max": 18,
-        "uv_max": 0.7,
-        "aqi_max": 22,
-        "lake": 6.1,
-        "ok_share": 0.33,
-        "sun_share": 0.0
-      },
-      "model": "claude-opus-5-5"
-    },
-    "2027-01-03": {
-      "headline": "Snowy and freezing, 1 °C max",
-      "subline": "Snow 10:00–15:00. Flat water, 7–11 km/h, no chop at the dock.",
-      "source": "model",
-      "written": "2027-01-02T04:53:28+00:00",
-      "slot": "2027-01-02-morning",
-      "sig": "[\"poor\", [\"ICE\", \"\", \"\"], [\"SNOW\", \"m\", \"a\"], [\"FLAT\", \"m\", \"a\"]]",
+      "written": "2027-01-02T11:08:33+00:00",
+      "slot": "2027-01-02-midday",
+      "sig": "[\"poor\", [\"ICE\", \"\", \"\"], [\"RAIN\", \"d\", \"a\"], [\"SNOW\", \"a\", \"a\"], [\"FLAT\", \"d\", \"a\"]]",
       "points": [
         {
           "theme": "ICE",
@@ -73,20 +16,83 @@
           "to": null
         },
         {
+          "theme": "RAIN",
+          "text": "Rain most of the day.",
+          "from": "12:08",
+          "to": "16:00"
+        },
+        {
           "theme": "SNOW",
-          "text": "Snow 10:00–15:00.",
-          "from": "10:00",
-          "to": "15:00"
+          "text": "Snow from 16:00.",
+          "from": "16:00",
+          "to": "16:54"
         },
         {
           "theme": "FLAT",
-          "text": "Flat water all day: 7–11 km/h, no chop at the dock.",
+          "text": "Dead flat for the rest of the day: wind under 5 km/h.",
+          "from": "12:08",
+          "to": "16:54"
+        },
+        {
+          "theme": "TEMP",
+          "text": "Air 1 °C. Lake 6 °C.",
+          "from": null,
+          "to": null
+        }
+      ],
+      "facts": {
+        "window": "12:08–16:54",
+        "mood": "poor",
+        "tmin": 1.0,
+        "tmax": 1.3,
+        "wind": [
+          3,
+          4
+        ],
+        "gust_max": 8,
+        "uv_max": 0.5,
+        "aqi_max": 22,
+        "lake": 6.1,
+        "ok_share": 0.0,
+        "sun_share": 0.0
+      },
+      "model": "claude-opus-5-5"
+    },
+    "2027-01-03": {
+      "headline": "Sunday on ice, 0 °C max",
+      "subline": "Snow showers on and off, flat water with 8–12 km/h breeze.",
+      "source": "model",
+      "written": "2027-01-02T11:08:33+00:00",
+      "slot": "2027-01-02-midday",
+      "sig": "[\"poor\", [\"ICE\", \"\", \"\"], [\"SNOW\", \"m\", \"a\"], [\"FLAT\", \"m\", \"a\"], [\"OFFSHORE\", \"d\", \"d\"]]",
+      "points": [
+        {
+          "theme": "ICE",
+          "text": "Freezing: 0 °C at most.",
+          "from": null,
+          "to": null
+        },
+        {
+          "theme": "SNOW",
+          "text": "Snow 09:00–10:00 and 11:00–14:00 and 15:00–16:00.",
+          "from": "09:00",
+          "to": "16:00"
+        },
+        {
+          "theme": "FLAT",
+          "text": "Flat water until 11:00 and from 12:00: 8–12 km/h, no chop at the dock.",
           "from": "08:16",
           "to": "16:55"
         },
         {
+          "theme": "OFFSHORE",
+          "text": "Light offshore breeze 11:00–12:00, 12 km/h: flat at the dock.",
+          "from": "11:00",
+          "to": "12:00"
+        },
+        {
           "theme": "TEMP",
-          "text": "Air -0–1 °C. Lake 6 °C.",
+          "text": "Air 0 °C. Lake 6 °C.",
           "from": null,
           "to": null
         }
@@ -94,14 +100,14 @@
       "facts": {
         "window": "08:16–16:55",
         "mood": "poor",
-        "tmin": -0.5,
-        "tmax": 0.7,
+        "tmin": -0.4,
+        "tmax": 0.5,
         "wind": [
-          7,
-          11
+          8,
+          12
         ],
-        "gust_max": 20,
-        "uv_max": 1.8,
+        "gust_max": 23,
+        "uv_max": 1.6,
         "aqi_max": 21,
         "lake": 6.1,
         "ok_share": 0.44,
@@ -110,12 +116,12 @@
       "model": "claude-opus-5-5"
     },
     "2027-01-04": {
-      "headline": "Frozen Monday, dead flat water",
-      "subline": "Air -4 to -0 °C, wind 1–5 km/h, no chop. Lake 6 °C.",
+      "headline": "Frozen fog, dead flat water",
+      "subline": "Fog until 10:00 and 11:00–14:00, visibility down to 0.5 km.",
       "source": "model",
-      "written": "2027-01-02T04:53:28+00:00",
-      "slot": "2027-01-02-morning",
-      "sig": "[\"poor\", [\"ICE\", \"\", \"\"], [\"FLAT\", \"m\", \"a\"]]",
+      "written": "2027-01-02T11:08:33+00:00",
+      "slot": "2027-01-02-midday",
+      "sig": "[\"poor\", [\"ICE\", \"\", \"\"], [\"FOG\", \"m\", \"a\"], [\"FLAT\", \"m\", \"a\"]]",
       "points": [
         {
           "theme": "ICE",
@@ -124,8 +130,14 @@
           "to": null
         },
         {
+          "theme": "FOG",
+          "text": "Fog until 10:00 and 11:00–14:00, visibility down to 0.5 km.",
+          "from": "08:16",
+          "to": "14:00"
+        },
+        {
           "theme": "FLAT",
-          "text": "Flat water all day: 1–5 km/h, no chop at the dock.",
+          "text": "Dead flat all day: wind under 5 km/h.",
           "from": "08:16",
           "to": "16:56"
         },
@@ -139,22 +151,22 @@
       "facts": {
         "window": "08:16–16:56",
         "mood": "poor",
-        "tmin": -3.7,
-        "tmax": -0.5,
+        "tmin": -3.9,
+        "tmax": -0.1,
         "wind": [
-          1,
-          5
+          2,
+          4
         ],
-        "gust_max": 10,
+        "gust_max": 9,
         "uv_max": 1.7,
         "aqi_max": 27,
         "lake": 6.1,
-        "ok_share": 1.0,
-        "sun_share": 0.0
+        "ok_share": 0.44,
+        "sun_share": 0.11
       },
       "model": "claude-opus-5-5"
     }
   },
-  "updated": "2027-01-02T04:53:28+00:00",
-  "slot": "2027-01-02-morning"
+  "updated": "2027-01-02T11:08:33+00:00",
+  "slot": "2027-01-02-midday"
 }
